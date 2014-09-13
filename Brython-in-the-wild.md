@@ -1,0 +1,44 @@
+A list of apps powered by Brython:
+
+* http://brython.info/gallery/gallery_en.html (the official Brython gallery)
+
+* http://mathsanswers.org.uk/demos/norbinpo/index.html (Graphs of Probability Distributions)
+
+* http://hamwaves.com/lpda/en/index.html (Log-Periodic Dipole Array Calculator)
+
+* http://raspberry-python.blogspot.fr/2013/08/a-python-interactive-console-in-my-blog.html (Do you want an interactive console in your blog?)
+
+
+* http://alexstroubleshooting.blogspot.com.es/2013/11/two-way-data-binding-in-brython.html (Brython meets Knockout.js)
+
+
+* http://www.ifsc.usp.br/~htpoligo/about.html (A primer design tool for high-throughput gene cloning and site-directed mutagenesis)
+
+
+* http://jsdo.it/ohisama1/tnRN (FizzBuzz solved in Brython)
+
+
+* http://reeborg.ca/world.html, http://reeborg.ca/docs/begin_py_en/ (Learn Python interactively)
+
+
+* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/todo_bootstrapped.html (TO-DO app, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+
+
+* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+
+
+* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+
+
+* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+
+
+* http://curious-electric.com/brython-playground/ (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
+
+* http://kikocorreoso.bitbucket.org/pyfiddle/ (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/))
+
+* https://shux-dev.appspot.com/ (an interactive shell. work in progress, keep an eye on it, [code repo](https://github.com/carlsmith/brash))
+
+* http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder))
+
+* http://pilas-editor.com.ar/ (Learn programming online with Python and videogames. in spanish)
