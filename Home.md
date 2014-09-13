@@ -4,15 +4,9 @@ At the moment, only Javascript is supported for local client programming. *The o
 
 The [Brython site](http://www.brython.info) provides documentation and online working examples
 
-To get started, [download](https://bitbucket.org/olemis/brython/downloads) and unzip the gz file called "Brython-site-mirror", then launch an HTTP server (eg the included Python server) and start testing Brython locally
+To get started, [download](https://github.com/PierreQuentel/brython/releases) and unzip the gz file called "Brython-site-mirror", then launch an HTTP server (eg the included Python server) and start testing Brython locally
 
 To deploy Brython on a web site, upload the content of the smaller package to the server
-
-If you want to edit the code, don't edit *brython.js* itself : it is a compressed, uncommented, unindented file. Edit the individual .js files instead, then generate a new version of *brython.js* with the Python script *make_dist.py*
-
-[Developer API wiki page](https://bitbucket.org/olemis/brython/wiki/Developer%20Docs%20API)
-
-[Google Summer of Code Idea List](https://bitbucket.org/olemis/brython/wiki/Google%20Summer%20of%20Code%20(GSOC%202014)%20Idea%20List)
 
 [Webapps for Firefox OS](https://bitbucket.org/olemis/brython/wiki/FirefoxOS)
 
