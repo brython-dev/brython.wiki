@@ -8,12 +8,12 @@ To get started, [download](https://github.com/PierreQuentel/brython/releases) an
 
 To deploy Brython on a web site, upload the content of the smaller package to the server
 
-[Webapps for Firefox OS](https://bitbucket.org/olemis/brython/wiki/FirefoxOS)
+[Webapps for Firefox OS](https://github.com/PierreQuentel/brython/wiki/FirefoxOS)
 
-[Brython in the wild](https://bitbucket.org/olemis/brython/wiki/Brython%20in%20the%20wild) Some examples showing the use of Brython
+[Brython in the wild](https://github.com/PierreQuentel/brython/wiki/Brython%20in%20the%20wild) Some examples showing the use of Brython
 
-[Brython videos and talks](https://bitbucket.org/olemis/brython/wiki/Brython%20videos%20and%20talks)
+[Brython videos and talks](https://github.com/PierreQuentel/brython/wiki/Brython%20videos%20and%20talks)
 
-[Share your Brython snippet](https://bitbucket.org/olemis/brython/wiki/Share%20your%20Brython%20snippet)
+[Share your Brython snippet](https://github.com/PierreQuentel/brython/wiki/Share%20your%20Brython%20snippet)
 
-[BREPs (BRython Enhancement Proposals)](https://bitbucket.org/olemis/brython/wiki/This%20page%20will%20list%20BRython%20Enhancement%20Proposals%20(BREPs)) 
+[BREPs (BRython Enhancement Proposals)](https://github.com/PierreQuentel/brython/wiki/This%20page%20will%20list%20BRython%20Enhancement%20Proposals%20(BREPs)) 
