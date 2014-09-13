@@ -1,0 +1,11 @@
+* [PyConUS 2014, Python in the browser by Susan Tan](http://www.youtube.com/watch?v=BcDV9QUium4) [VIDEO]
+
+* [PyConES 2013, Brython or how to learn javascript even if you don't want, Kiko Correoso (in spanish)](http://www.youtube.com/watch?v=pFiuOqlPnh8) [VIDEO]
+
+* [A Brython app running in an Android phone](https://docs.google.com/file/d/0B4OEtv-kAaTBNG9HSTEtbkIwSU0/edit) [VIDEO]
+
+* [Python in the browser, saying goodbye to javascript](http://streaming.serpro.gov.br/cisl/pythonnobrowser.html) [in portuguese] [VIDEO]
+
+* [Brythonmagic, a magic extension to use Brython in the IPython notebook](http://www.youtube.com/watch?v=adQzjuUX0kw&feature=youtu.be) [VIDEO]
+
+* [PyGrunn Juen 2013, Brython: Python in the client side of programming by Spyros Ioakeimidis](http://www.slideshare.net/spyrosioakeimidis/brython-py-grunn-monthly-11062013) [SLIDES]
