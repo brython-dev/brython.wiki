@@ -1,5 +1,11 @@
 A list of apps powered by Brython:
 
+* http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
+
+* http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
+
+* http://codepen.io/juancarlospaco/pen/bDnwg/top?editors=100 Brython Giant A, ASCII-Art
+
 * http://brython.info/gallery/gallery_en.html (the official Brython gallery)
 
 * http://mathsanswers.org.uk/demos/norbinpo/index.html (Graphs of Probability Distributions)
