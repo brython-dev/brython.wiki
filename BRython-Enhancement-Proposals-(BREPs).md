@@ -2,34 +2,143 @@
 
 # Index by Category
 
-## Index by Category
+<table>
+  <tr>
+    <th colspan="4">Meta-PEPs (PEPs about PEPs or Processes)</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td><a href="http://legacy.python.org/dev/peps/pep-0001/">[1]</a></td>
+    <td>PEP purpose and guidelines</td>
+    <td>Warsaw, Hylton, Goodger, Coghlan</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>[2]</a></td>
+    <td>Bug fix releases</td>
+    <td>---</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>[3]</a></td>
+    <td>Style guide for Python code</td>
+    <td>---</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>[4]</a></td>
+    <td>Style guide for Javascript code</td>
+    <td>---</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>[5]</a></td>
+    <td>Voting guidelines</td>
+    <td>---</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>[6]</a></td>
+    <td>Removing support for little used platforms</td>
+    <td>---</td>
+  </tr>
+</table>
 
-     num  title                                                   owner
-     ---  -----                                                   -----
- P     1  PEP Purpose and Guidelines                              Warsaw, Hylton, Goodger, Coghlan
- P     4  Deprecation of Standard Modules                         von Löwis
- P     5  Guidelines for Language Evolution                       Prescod
- P     6  Bug Fix Releases                                        Aahz, Baxter
- P     7  Style Guide for C Code                                  GvR
- P     8  Style Guide for Python Code                             GvR, Warsaw, Coghlan
- P     9  Sample Plaintext PEP Template                           Warsaw
- P    10  Voting Guidelines                                       Warsaw
- P    11  Removing support for little used platforms              von Löwis
- P    12  Sample reStructuredText PEP Template                    Goodger, Warsaw
+<table>
+  <tr>
+    <th colspan="4">Other Informational PEPs</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-## Other Informational PEPs
+<table>
+  <tr>
+    <th colspan="4">Accepted PEPs (accepted; may not be implemented yet)</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-## Accepted PEPs (accepted; may not be implemented yet)
+<table>
+  <tr>
+    <th colspan="4">Open PEPs (under consideration)</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-## Open PEPs (under consideration)
+<table>
+  <tr>
+    <th colspan="4">Finished PEPs (done, implemented in code repository)</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-## Finished PEPs (done, implemented in code repository)
-
-## Historical Meta-PEPs and Informational PEPs
-
-## Deferred PEPs
-
-## Abandoned, Withdrawn, and Rejected PEPs
+<table>
+  <tr>
+    <th colspan="4">Abandoned, Withdrawn, and Rejected PEPs</th>
+  </tr>
+  <tr>
+    <td>Key</td>
+    <td>num</td>
+    <td>title</td>
+    <td>owner</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 # Key
 
