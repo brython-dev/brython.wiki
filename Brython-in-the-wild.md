@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* http://www.cs.cmu.edu/~112/index.html Carneggie Mellon University using Brython (See HTML Source)
+
 * http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
 
 * http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
@@ -39,12 +41,10 @@ A list of apps powered by Brython:
 * https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
 
 
-* http://curious-electric.com/brython-playground/ (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
+* http://curious-electric.com/brython-playground (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
 
-* http://kikocorreoso.bitbucket.org/pyfiddle/ (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/))
-
-* https://shux-dev.appspot.com/ (an interactive shell. work in progress, keep an eye on it, [code repo](https://github.com/carlsmith/brash))
+* http://kikocorreoso.bitbucket.org/pyfiddle (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/))
 
 * http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder))
 
-* http://pilas-editor.com.ar/ (Learn programming online with Python and videogames. in spanish)
+* http://pilas-editor.com.ar (Learn programming online with Python and videogames. Spanish)
