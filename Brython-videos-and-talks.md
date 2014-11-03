@@ -1,3 +1,5 @@
+* [PyConFr 2014, Brython (Python dans le navigateur)](http://brython.info/slideshow/fr/brython_pycon.html) [slideshow]
+
 * [PyConUS 2014, Python in the browser by Susan Tan](http://www.youtube.com/watch?v=BcDV9QUium4) [VIDEO]
 
 * [PyConES 2013, Brython or how to learn javascript even if you don't want, Kiko Correoso (in spanish)](http://www.youtube.com/watch?v=pFiuOqlPnh8) [VIDEO]
