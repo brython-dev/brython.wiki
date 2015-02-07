@@ -1,6 +1,6 @@
 A list of apps powered by Brython:
 
-* http://pion.com.br/browser_invaders/ Browser Invaders ! by João Sebastião de Oliveira Bueno
+* http://pion.com.br/browser_invaders/ Browser Invaders ! by João Sebastião de Oliveira Bueno ([repo here](https://github.com/jsbueno/browser_invaders))
 
 * http://www.cs.cmu.edu/~112/index.html Carneggie Mellon University using Brython (See HTML Source)
 
