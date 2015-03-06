@@ -51,3 +51,5 @@ A list of apps powered by Brython:
 * http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder))
 
 * http://pilas-editor.com.ar (Learn programming online with Python and videogames. Spanish)
+
+* https://github.com/daGrevis/pong-py (Pong game made with Brython [showed at Python Latvia](http://python.lv/tag/brython.html))
