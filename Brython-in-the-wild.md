@@ -1,6 +1,9 @@
 A list of apps powered by Brython:
 
+* https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
+
 * http://kerlam.pythonanywhere.com/plugins/game/ A bêta platform test ! By Kerlam Studio ( Code Source : http://kerlam.pythonanywhere.com/media/js/game.py )
+
 * http://pion.com.br/browser_invaders/ Browser Invaders ! by João Sebastião de Oliveira Bueno ([repo here](https://github.com/jsbueno/browser_invaders))
 
 * http://www.cs.cmu.edu/~112/index.html Carneggie Mellon University using Brython (See HTML Source)
@@ -19,30 +22,21 @@ A list of apps powered by Brython:
 
 * http://raspberry-python.blogspot.fr/2013/08/a-python-interactive-console-in-my-blog.html (Do you want an interactive console in your blog?)
 
-
 * http://alexstroubleshooting.blogspot.com.es/2013/11/two-way-data-binding-in-brython.html (Brython meets Knockout.js)
-
 
 * http://www.ifsc.usp.br/~htpoligo/about.html (A primer design tool for high-throughput gene cloning and site-directed mutagenesis)
 
-
 * http://jsdo.it/ohisama1/tnRN (FizzBuzz solved in Brython)
-
 
 * http://reeborg.ca/world.html, http://reeborg.ca/docs/begin_py_en/ (Learn Python interactively)
 
-
 * https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/todo_bootstrapped.html (TO-DO app, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-
 
 * https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
 
-
 * https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
 
-
 * https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-
 
 * http://curious-electric.com/brython-playground (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
 
