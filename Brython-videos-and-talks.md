@@ -1,3 +1,5 @@
+* [Brython: Not Celtic, Pythonic ! Françosi Dion at South East Linux Fest, June 2014](https://www.youtube.com/watch?v=w7Ag61tfeuQ) [VIDEO]
+
 * [PyConFr 2014, Brython (Python dans le navigateur)](http://brython.info/slideshow/fr/brython_pycon.html) [slideshow]
 
 * [PyConUS 2014, Python in the browser by Susan Tan](http://www.youtube.com/watch?v=BcDV9QUium4) [VIDEO]
