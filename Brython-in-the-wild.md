@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* https://www.youtube.com/watch?v=0SlsCa1k2R4 Gravity Cube, a pacman-like game by Aidan Lesh
+
 * https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
 
 * http://kerlam.pythonanywhere.com/plugins/game/ A bêta platform test ! By Kerlam Studio ( Code Source : http://kerlam.pythonanywhere.com/media/js/game.py )
