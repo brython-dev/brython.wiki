@@ -10,11 +10,12 @@ To deploy Brython on a web site, upload the content of the smaller package to th
 
 Featured links :
 
-* [Webapps for Firefox OS](FirefoxOS)
 * [Brython in the wild](Brython in the wild) Some examples showing the use of Brython
 * [Brython videos and talks](Brython videos and talks)
 * [Share your Brython snippet](Share your Brython snippet)
 * [BREPs (BRython Enhancement Proposals)](BRython Enhancement Proposals (BREPs)) 
+* [Webapps for Firefox OS](FirefoxOS)
+* [Packages for Brython](Packages)
 
 Related projects :
 
