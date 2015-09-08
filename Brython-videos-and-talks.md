@@ -14,4 +14,4 @@
 
 * [PyGrunn Juen 2013, Brython: Python in the client side of programming by Spyros Ioakeimidis](http://www.slideshare.net/spyrosioakeimidis/brython-py-grunn-monthly-11062013) [SLIDES]
 
-* [PyOhio, 2015, Introduction to PySchool.net](https://www.youtube.com/watch?v=SBJR1WCBC0c)
+* [PyOhio, 2015, Introduction to PySchool.net](https://www.youtube.com/watch?v=SBJR1WCBC0c) [VIDEO]
