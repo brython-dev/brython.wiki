@@ -1,6 +1,3 @@
-How Brython works
-=================
-
 Translation from Python to Javascript
 -------------------------------------
 
