@@ -75,7 +75,7 @@ Python strings are implemented as Javascript strings.
 Python lists are implemented as Javascript arrays.
 
 Python integers are implemented as Javascript numbers if they are in the range
-of Javascript "safe integers", ie in the range [-(2**53-1), 2**53-1] ; outside
+of Javascript "safe integers", ie in the range [-(2^53-1), 2^53-1] ; outside
 of this range they are implemented with an internal class.
 
 Python floats are implemented as instances of the Javascript `Number` class.
