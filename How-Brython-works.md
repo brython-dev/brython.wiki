@@ -19,7 +19,7 @@ A typical Brython-powered HTML page looks like this :
 </html>
 ```
 
-brython.js exposes 2 names in the global Javascript namespace : `brython`
+__brython.js__ exposes 2 names in the global Javascript namespace : `brython`
 (the function called on page load) and `__BRYTHON__`, an object that holds all
 internal objects needed to run Python scripts.
 
