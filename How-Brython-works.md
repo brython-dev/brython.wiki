@@ -32,7 +32,7 @@ get the content of the file at the specified url, and its source is converted
 and executed as above.
 
 The translation to Javascript takes the following steps :
-- a tokenizer reads the tokens in the source code and pass them to an automat
+- a tokenizer reads the tokens in the source code and passes them to an automat
   that builds an astract tree for the code, or raises `SyntaxError` or
   `IndentationError`.
 - this tree is transformed (nodes are added or modified) to translate some
