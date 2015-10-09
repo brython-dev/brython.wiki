@@ -75,7 +75,7 @@ Implementation of Python objects
 --------------------------------
 Python strings are implemented as Javascript strings.
 
-Python lists are implemented as Javascript arrays.
+Python lists and tuples are implemented as Javascript arrays.
 
 Python integers are implemented as Javascript numbers if they are in the range
 of Javascript "safe integers", ie [-(2^53-1), 2^53-1] ; outside of this range 
