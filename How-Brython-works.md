@@ -66,8 +66,8 @@ Builtin objects
 ---------------
 
 `__BRYTHON__` has an attribute `builtins` that stores all the built-in 
-Python names (classes, functions, exceptions, objects) are stored, usually 
-with the same name : for instance, the built-in class `int` is stored as 
+Python names (classes, functions, exceptions, objects), usually with the 
+same name : for instance, the built-in class `int` is stored as 
 `__BRYTHON__.builtins.int`. Only names that conflict with Javascript naming 
 rules must be changed, eg `super()` is implemented as `__BRYTHON__.$$super`.
 
