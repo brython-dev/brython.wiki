@@ -65,11 +65,11 @@ All this is done in the script __py2js.js__ :
 Builtin objects
 ---------------
 
-Among the attributes of `__BRYTHON__`, all the built-in Python names (classes,
-functions, exceptions, objects) are stored, usually with the same name : for
-instance, the built-in class `int` is stored as `__BRYTHON__.int`. Only names
-that conflict with Javascript naming rules must be changed, eg `super()` is
-implemented as `__BRYTHON__.$$super`.
+`__BRYTHON__` has an attribute `builtins` that stores all the built-in 
+Python names (classes, functions, exceptions, objects) are stored, usually 
+with the same name : for instance, the built-in class `int` is stored as 
+`__BRYTHON__.builtins.int`. Only names that conflict with Javascript naming 
+rules must be changed, eg `super()` is implemented as `__BRYTHON__.$$super`.
 
 Implementation of Python objects
 --------------------------------
