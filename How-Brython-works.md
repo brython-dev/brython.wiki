@@ -85,8 +85,37 @@ Python floats are implemented as instances of the Javascript `Number` class.
 
 All other Python classes (builtin or user-defined) are implemented with 2
 Javascript objects :
-- a function to create instances
-- an object that holds the class attibutes and methods
+- a factory function to create instances of the class
+- a class dictionary, ie an object that holds the class attributes and methods, 
+including special attributes like `__mro__`, a list of the classes used for 
+attribute resolution
+
+A minimal implementation of a class is done by such code : 
+
+    $B.make_class = function(class_obj){
+        // class_obj has at least an attribute "name", and possibly an attribute
+        // init
+    
+        function A(){
+            var res = {__class__:A.$dict}
+            if(class_obj.init){
+                class_obj.init.apply(null, 
+                    [res].concat(Array.prototype.slice.call(arguments)))
+            }
+            return res
+        }
+    
+        A.__class__ = $B.$factory
+    
+        A.$dict = {
+            $factory: A,
+            __class__: $B.type,
+            __name__: class_obj.name
+        }
+        A.$dict.__mro__ = [A.$dict, object.$dict]
+    
+        return A
+    }
 
 Name resolution
 ---------------
