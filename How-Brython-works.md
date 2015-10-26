@@ -126,9 +126,9 @@ A minimal implementation of a class is done by such code :
         return factory
     }
 
-This function returns the factory function `factory()` ; the associated class
-dictionary is `factory.$dict`. Each object has an attribute `__class__` which is
-the class dictionary : 
+This function returns the factory function `factory()`. 
+
+Each object in this code has an attribute `__class__` :
 
 - factory functions all have the same `__class__` attribute, 
 `__BRYTHON__.$factory`, defined in _py_type.js_
