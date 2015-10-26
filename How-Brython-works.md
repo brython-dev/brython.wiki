@@ -74,8 +74,7 @@ rules must be changed, eg `super()` is implemented as `__BRYTHON__.$$super`.
 Implementation of Python objects
 --------------------------------
 
-Objects implemented as native Javascript objects
-================================================
+### Objects implemented as native Javascript objects
 
 Python strings are implemented as Javascript strings.
 
@@ -87,8 +86,8 @@ they are implemented with an internal class.
 
 Python floats are implemented as instances of the Javascript `Number` class.
 
-Other types
-===========
+### Other types
+
 All other Python classes (builtin or user-defined) are implemented with 2
 Javascript objects :
 - a factory function to create instances of the class
