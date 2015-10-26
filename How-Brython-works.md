@@ -96,8 +96,8 @@ A minimal implementation of a class is done by such code :
         // class_obj has at least an attribute "name", and possibly an attribute
         // init
     
-        function A(){
-            var res = {__class__:A.$dict}
+        function factory(){
+            var res = {__class__: factory.$dict}
             if(class_obj.init){
                 class_obj.init.apply(null, 
                     [res].concat(Array.prototype.slice.call(arguments)))
@@ -105,17 +105,28 @@ A minimal implementation of a class is done by such code :
             return res
         }
     
-        A.__class__ = $B.$factory
+        factory.__class__ = $B.$factory
     
-        A.$dict = {
-            $factory: A,
+        factory.$dict = {
+            $factory: factory,
             __class__: $B.type,
             __name__: class_obj.name
         }
-        A.$dict.__mro__ = [A.$dict, object.$dict]
+        factory.$dict.__mro__ = [factory.$dict, object.$dict]
     
-        return A
+        return factory
     }
+
+This function returns the factory function `factory()` ; the associated class
+dictionary is `factory.$dict`. Each object has an attribute `__class__` which is
+the class dictionary : 
+
+- factory functions all have the same `__class__` attribute, 
+`__BRYTHON__.$factory`, defined in _py_type.js_
+- class dictionaries all have the same `__class__` attribute, 
+`__BRYTHON__.$type`, also defined in _py_type.js_
+- instances of a class have `__class__` set to the class dictionary (see
+the first line of the function `factory()` above)
 
 Name resolution
 ---------------
