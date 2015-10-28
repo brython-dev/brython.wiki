@@ -99,7 +99,8 @@ The objects are distinct in Brython code for clarity, but each one references
 the other : the class dictionary is the attribute `$dict` of the factory function,
 the factory function is the attribute `$factory` of the class dictionary.
 
-A minimal implementation of a class is done by such code : 
+A minimal implementation of a class is done by such code, which returns the 
+factory function : 
 
     $B.make_class = function(class_obj){
         // class_obj has at least an attribute "name", and possibly an attribute
@@ -125,8 +126,6 @@ A minimal implementation of a class is done by such code :
     
         return factory
     }
-
-This function returns the factory function `factory()`. 
 
 Each object in this code has an attribute `__class__` :
 
