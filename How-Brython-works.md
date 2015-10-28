@@ -56,7 +56,7 @@ All this is done in the script __py2js.js__ :
 - an instance of `$Node` is created for each new statement, and a context is
   created for the node
 - new tokens generally change the state of the context by a call such as
-  `context = transition(context, token_type, token_value)`
+    context = transition(context, token_type, token_value)
 - context is an instance of one of the classes defined in the script, whose
   name starts with `$` and ends with `Ctx` : for instance, when the tokenizer
   encounters the keyword `try`, the function `transition()` retuns an instance
