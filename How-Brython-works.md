@@ -59,7 +59,7 @@ All this is done in the script __py2js.js__ :
 ```javascript
 context = transition(context, token_type, token_value)
 ```
-- context is an instance of one of the classes defined in the script, whose
+- `context` is an instance of one of the classes defined in the script, whose
   name starts with `$` and ends with `Ctx` : for instance, when the tokenizer
   encounters the keyword `try`, the function `transition()` retuns an instance
   of `$TryCtx`
