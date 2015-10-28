@@ -91,9 +91,7 @@ Python floats are implemented as instances of the Javascript `Number` class.
 All other Python classes (builtin or user-defined) are implemented with 2
 Javascript objects :
 - a _factory function_ to create instances of the class
-- a _class dictionary_, ie an object that holds the class attributes and methods, 
-including special attributes like `__mro__`, a list of the classes used for 
-attribute resolution
+- a _class dictionary_, ie an object that holds the class attributes and methods
 
 The objects are distinct in Brython code for clarity, but each one references
 the other : the class dictionary is the attribute `$dict` of the factory function,
@@ -135,6 +133,9 @@ Each object in this code has an attribute `__class__` :
 `__BRYTHON__.$type`, also defined in _py_type.js_
 - instances of a class have `__class__` set to the class dictionary (see
 the first line of the function `factory()` above)
+
+The class dictionary has an attribute `__mro__`, a list of the classes 
+used for attribute resolution on instances of the class.
 
 Name resolution
 ---------------
