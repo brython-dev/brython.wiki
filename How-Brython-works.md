@@ -22,9 +22,9 @@ A typical Brython-powered HTML page looks like this :
 __brython.js__ is the minified concatenation of individual scripts that
 handle specific tasks, either at compile time (generation of Javascript code
 from Python source : done in __py2js.js__) or at run time (for instance, 
-implementation of all Python built-in objects, eg in 
-__py_builtin_functions.js__, __py_list.js__ for `list` and `tuple`, etc). 
-The development is done on the individual scripts, not on __brython.js__.
+implementation of all Python built-in objects, eg in __py_list.js__ for 
+`list` and `tuple`, __py_string.js__ for `str`, etc). The development is 
+done on the individual scripts, not on __brython.js__.
 
 __brython.js__ exposes 2 names in the global Javascript namespace : `brython`
 (the function called on page load) and `__BRYTHON__`, an object that holds all
