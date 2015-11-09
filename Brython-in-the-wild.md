@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* http://tabelas.alhur.es/ a round-robin tournament fixtures generator, previously on Flask, now running on Brython as a static page.
+
 * https://www.youtube.com/watch?v=0SlsCa1k2R4 Gravity Cube, a pacman-like game by Aidan Lesh
 
 * https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
