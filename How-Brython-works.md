@@ -140,6 +140,78 @@ the first line of the function `factory()` above)
 The class dictionary has an attribute `__mro__`, a list of the classes 
 used for attribute resolution on instances of the class.
 
+Functions
+---------
+
+Python functions are implemented as Javascript functions, but there are many differences, both with function definition and function calls. 
+
+To define a Python function, its parameters can be specified in many ways : named parameters, eg `def f(x):`; with default values : `def f(x=1):`; holders for additional positional and keyword arguments : `def f(*x, **y):`
+
+A Python function can be called with positional arguments :  `f(2)`, keyword arguments : `f(y=1)`, packed iterables : `f(*args)` and packed dictionaries : `f(**kw)`.
+
+Javascript also has a variety of ways to handle parameters : named parameters : `function f(x)`, and a way to handle arguments with the object arguments that can be used inside the function, more or less like a list : `function f(){var x=arguments[0]}`. Function calls can be done with named arguments : `f(x)`, or with the methods `call` and `apply`.
+
+For function calls, the arguments passed to the Python function are translated this way :
+
+- positional arguments are kept unmodified
+- packed tuples are unpacked and added to the positional arguments
+- all keyword arguments (including packed dictionaries) are grouped in a single argument put at the end of the argument list. It is a Javascript object with 2 keys: `$nat` set to `"kw"` and `kw` set to an object indexed by the keyword arguments keys
+
+For instance, the call 
+
+```python
+f(1, *t, x=2, **d)
+```
+where `t=['a', 'b']` and `d = {'z': 99}` is translated to 
+
+```javascript
+f(1, 'a', 'b', {$nat: 'kw', kw: {x: 2, z: 99}})
+```
+
+Python function definitions are translated to a Javascript function definition that takes no significant parameters ; the arguments values are set at the beginning of the function body, using the object `argument` and the function `$B.args` defined in __py_utils.js__. This function takes the following parameters, initialised from the Python function parameters :
+
+```javascript
+$B.args = function($fname, argcount, slots, var_names, $args, $dobj,
+    extra_pos_args, extra_kw_args)
+```
+
+- `$fname` is the function name
+- `argcount` is the number of named parameters expected by the function, not counting the holders for extra positional or keyword arguments
+- `slots` is a Javascript object indexed by the expected named parameters, with value set to "null"
+- `var_names` is a list of expected named parameters. It is the equivalent of `Object.keys(slots)`, but for performance reasons the list is explicitely created in the function body, instead of being created at each function call
+- `$args` is the iterable holding the arguments passed to the function, generally set to the Javascript built-in `arguments`
+- `$dobj` is a Javascript dictionary for the named arguments that take default values ; set to `{}` if no default value is specified
+- `extra_pos_args` is the name of the holder for extra positional arguments, or `null`
+- `extra_kw_args` is the name of the holder for extra keyword arguments, or `null`
+
+A few examples :
+
+for `def f(x):` the Javascript function starts with
+
+```javascript
+var $ns = $B.args("f", 1, {x:null}, ['x'], arguments, {}, null, null)
+```
+
+for `def f(x, y=1):`
+
+```javascript
+var $ns = $B.args("f", 2, {x:null: y:null}, ['x', 'y'], arguments, {y: 2}, null, null)
+```
+
+for `def f(x, *t)`:
+
+```javascript
+var $ns = $B.args("f", 1, {x:null}, ['x'], arguments, {}, "t", null)
+```
+
+for `def f(x, y=1, *t, **d)`:
+
+```javascript
+var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments, {y: 2}, "t", "d")
+```
+
+
+
 Name resolution
 ---------------
 
