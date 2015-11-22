@@ -149,7 +149,7 @@ To define a Python function, its parameters can be specified in many ways : name
 
 A Python function can be called with positional arguments :  `f(2)`, keyword arguments : `f(y=1)`, packed iterables : `f(*args)` and packed dictionaries : `f(**kw)`.
 
-Javascript also has a variety of ways to handle parameters : named parameters : `function f(x)`, and a way to handle arguments with the object arguments that can be used inside the function, more or less like a list : `function f(){var x=arguments[0]}`. Function calls can be done with named arguments : `f(x)`, or with the methods `call` and `apply`.
+Javascript also has a variety of ways to handle parameters : named parameters : `function f(x)`, and a way to handle arguments with the object `arguments` that can be used inside the function, more or less like a list : `function f(){var x=arguments[0]}`. Function calls can be done with named arguments : `f(x)`, or with the methods `call` and `apply`.
 
 For function calls, the arguments passed to the Python function are translated this way :
 
