@@ -212,7 +212,13 @@ var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments,
     {y: 2}, "t", "d")
 ```
 
+`$B.args` checks the arguments passed to the function and raises 
+exceptions if there are missing or unexpected arguments. Otherwise, the
+object returned is indexed by the name of the arguments passed and, if
+specified, the name of the holders for extra arguments.
 
+For instance, in the last example above, `$ns` will have the keys `x, y,
+t` and `d`.
 
 Name resolution
 ---------------
