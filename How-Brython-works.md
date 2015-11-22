@@ -195,7 +195,8 @@ var $ns = $B.args("f", 1, {x:null}, ['x'], arguments, {}, null, null)
 for `def f(x, y=1):`
 
 ```javascript
-var $ns = $B.args("f", 2, {x:null: y:null}, ['x', 'y'], arguments, {y: 2}, null, null)
+var $ns = $B.args("f", 2, {x:null: y:null}, ['x', 'y'], arguments, 
+    {y: 2}, null, null)
 ```
 
 for `def f(x, *t)`:
@@ -207,7 +208,8 @@ var $ns = $B.args("f", 1, {x:null}, ['x'], arguments, {}, "t", null)
 for `def f(x, y=1, *t, **d)`:
 
 ```javascript
-var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments, {y: 2}, "t", "d")
+var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments, 
+    {y: 2}, "t", "d")
 ```
 
 
