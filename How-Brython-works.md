@@ -231,6 +231,40 @@ Based on lexical analysis, including the `global` and `nonlocal` keywords, it
 is generally possible to know in which block a name is bound. It is translated
 as the attribute of the same name of the block names object.
 
+When the name is bound (eg "print(x)") and not bound (eg "x = 1"), the translation
+is actually a call to a function : `check(X['a'])` where `X` is the block names
+object. `check(name, obj)` is a function that checks if `obj` is undefined, and
+if so, throws a `NameError` or `UnboundLocalError` for the name. This is done
+because if a name is bound somewhere in a block, it may not have yet been bound 
+when it it referenced, for instance in examples like : 
+
+```python
+# example 1
+def f():
+    a
+a = f()
+
+# example 2
+class A:
+
+    def __init__(self):
+        a
+
+a = A()
+
+# example 3
+if False:
+    a = 0
+a
+
+# example 4
+def f():
+    if False:
+        a = 9
+    a
+f()
+```
+
 The only case when the block can't be determined is when the program imports
 names by `from some_module import *`. In this case :
 - it is impossible to know if a name like `range` referenced in the script is
