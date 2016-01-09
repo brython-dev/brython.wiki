@@ -239,25 +239,23 @@ because if a name is bound somewhere in a block, it may not have yet been bound
 when it it referenced, for instance in examples like : 
 
 ```python
-# example 1
+# example 1 : raises NameError
 def f():
     a
 a = f()
 
-# example 2
+# example 2 : raises NameError
 class A:
-
     def __init__(self):
         a
-
 a = A()
 
-# example 3
+# example 3 : raises NameError
 if False:
     a = 0
 a
 
-# example 4
+# example 4 : raises UnboundLocalError
 def f():
     if False:
         a = 9
