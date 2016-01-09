@@ -231,7 +231,7 @@ Based on lexical analysis, including the `global` and `nonlocal` keywords, it
 is generally possible to know in which block a name is bound. It is translated
 as the attribute of the same name of the block names object.
 
-When the name is bound (eg `print(x)`) and not bound (eg `x = 1`), the translation
+When the name is _referenced_ (eg `print(x)`) and not _bound_ (eg `x = 1`), the translation
 is actually a call to a function : `check('a', X['a'])` where `X` is the block names
 object. `check(name, obj)` is a function that checks if `obj` is undefined, and
 if so, throws a `NameError` or `UnboundLocalError` for the name. This is done
