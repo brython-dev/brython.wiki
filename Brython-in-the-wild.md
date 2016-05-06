@@ -12,11 +12,9 @@ A list of apps powered by Brython:
 
 * http://www.cs.cmu.edu/~112/index.html Carnegie Mellon University using Brython (See HTML Source)
 
-* http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
-
-* http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
-
-* http://codepen.io/juancarlospaco/pen/bDnwg/top?editors=100 Brython Giant A, ASCII-Art
+* - http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
+  - http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
+  - http://codepen.io/juancarlospaco/pen/bDnwg/top?editors=100 Brython Giant A, ASCII-Art
 
 * http://brython.info/gallery/gallery_en.html (the official Brython gallery)
 
