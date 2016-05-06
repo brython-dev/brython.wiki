@@ -35,13 +35,10 @@ A list of apps powered by Brython:
 
 * http://reeborg.ca/world.html, http://reeborg.ca/docs/begin_py_en/ (Learn Python interactively)
 
-* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/todo_bootstrapped.html (TO-DO app, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-
-* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-
-* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-
-* https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+* - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/todo_bootstrapped.html (TO-DO app, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
 
 * http://curious-electric.com/brython-playground (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
 
