@@ -264,6 +264,17 @@ def f():
 f()
 ```
 
+If lexical analysis shows that a referenced name is certainly defined,
+it is simply translated to `X['a']` : this is the case when the name has
+been bound in a previous line in the block, at the block level, not in
+an indented level. For instance in this case : 
+
+```python
+x = 0
+print(x)
+```
+
+
 The only case when the block can't be determined is when the program imports
 names by `from some_module import *`. In this case :
 - it is impossible to know if a name like `range` referenced in the script is
