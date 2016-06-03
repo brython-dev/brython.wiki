@@ -41,7 +41,7 @@ and executed as above.
 
 The translation to Javascript takes the following steps :
 - a tokenizer reads the tokens in the source code and passes them to an automat
-  that builds an astract tree for the code, or raises `SyntaxError` or
+  that builds an abstract tree for the code, or raises `SyntaxError` or
   `IndentationError`.
 - this tree is transformed (nodes are added or modified) to translate some
   single Python statements in a number of Javascript statements.
