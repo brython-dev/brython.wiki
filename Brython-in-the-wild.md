@@ -23,7 +23,6 @@ A list of apps powered by Brython:
 * - http://hamwaves.com/lpda/ (Log-Periodic Dipole Array Calculator)
   - http://hamwaves.com/zc.circular/ (Parallel Circular Conductor Transmission Line Calculator)
   - http://hamwaves.com/zc.square/ (Parallel Square Conductor Transmission Line Calculator)
-  - http://hamwaves.com/nvis/en/index.html (Mash-up page with JSON Cross Domain AJAX requests.)
 
 * http://raspberry-python.blogspot.fr/2013/08/a-python-interactive-console-in-my-blog.html (Do you want an interactive console in your blog?)
 
