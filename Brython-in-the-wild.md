@@ -49,4 +49,4 @@ A list of apps powered by Brython:
 
 * https://github.com/daGrevis/pong-py (Pong game made with Brython [showed at Python Latvia](http://python.lv/tag/brython.html))
 
-* http://www.mclibre.org/consultar/python/ Introducción a la programación con Python : course in Spanish, [introduction to Brython](http://www.mclibre.org/consultar/python/lecciones/brython_1.html) and a few examples, eg (SVG graphics)[http://www.mclibre.org/consultar/python/ejercicios/ej_svg_1.html]
+* http://www.mclibre.org/consultar/python/ Introducción a la programación con Python : course in Spanish, [introduction to Brython](http://www.mclibre.org/consultar/python/lecciones/brython_1.html) and a few examples, eg [SVG graphics](http://www.mclibre.org/consultar/python/ejercicios/ej_svg_1.html)
