@@ -1,10 +1,10 @@
 With Brython you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android applications, using the concept of WebView.
 
-The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html), and create a new application by following the instructions. 
+The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html). 
 
 ## 1. Initializing the application
 
-In this post, we suppose that you have entered :
+Follow the instructions to create a new application in Android Studio. In this post, we suppose that you have entered :
 
     application name  : NewBrythonApp
     company domain : brython
