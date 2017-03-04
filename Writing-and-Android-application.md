@@ -21,6 +21,8 @@ Android Studio starts building the project and presents a window like this one :
 
 ## 2. Customize settings
 
+### 2.1 activity_main.xml
+
 Edit the file `activity_main.xml` and replace its content by
 
     <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
