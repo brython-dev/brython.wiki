@@ -39,3 +39,47 @@ Edit the file `activity_main.xml` and replace its content by
              android:layout_height="match_parent" />
     </FrameLayout>
 
+### 2.2 MainActivity.java
+
+The content of this file may vary with the kind of application you want to use. The setting must at least allow the use of Javascript ; in the example below, geolocation is also enable.
+
+Keep the first line of the script (with the package name) and replace the rest with : 
+
+import android.content.Context;
+    import android.support.v7.app.AppCompatActivity;
+    import android.os.Bundle;
+    import android.webkit.WebChromeClient;
+    import android.webkit.WebSettings;
+    import android.webkit.WebView;
+    import android.webkit.GeolocationPermissions;
+    
+    public class MainActivity extends AppCompatActivity {
+    
+        private WebView mWebView;
+    
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.activity_main);
+    
+            mWebView = (WebView) findViewById(R.id.activity_main_webview);
+    
+            WebSettings webSettings = mWebView.getSettings();
+            // Enable Javascript
+            webSettings.setJavaScriptEnabled(true);
+            // Enable geolocation
+            webSettings.setGeolocationEnabled(true);
+            webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
+    
+            mWebView.setWebChromeClient(new WebChromeClient() {
+                // always accept geolocation
+                public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
+                    callback.invoke(origin, true, false);
+                }
+            });
+            Context context = getApplicationContext();
+            mWebView.getSettings().setGeolocationDatabasePath( context.getFilesDir().getPath() );
+            mWebView.loadUrl("file:///android_asset/www/index.html");
+        }
+    
+    }
