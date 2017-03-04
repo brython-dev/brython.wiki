@@ -4,10 +4,6 @@ At the moment, only Javascript is supported for local client programming. *The o
 
 The [Brython site](http://www.brython.info) provides documentation and online working examples.
 
-To get started, [download](https://github.com/PierreQuentel/brython/releases) and unzip the gz file called "Brython-site-mirror", then launch an HTTP server (eg the included Python server) and start testing Brython locally.
-
-To deploy Brython on a web site, upload the content of the smaller package to the server.
-
 Featured links :
 
 * [How Brython works](How Brython works) Information for developers
