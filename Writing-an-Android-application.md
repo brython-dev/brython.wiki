@@ -83,3 +83,25 @@ Keep the first line of the script (with the package name) and replace the rest w
         }
     
     }
+
+### 2.3 AndroidManifest.xml
+
+In the left menu, unfold `app/manifest` and double click on `AndroidManifest.xml`. Replace the content of the `<manifest>` tag by : 
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Brython Application"
+        android:supportsRtl="true"
+        android:theme="@style/NoTitleBar">
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
