@@ -41,7 +41,7 @@ Edit the file `activity_main.xml` and replace its content by
 
 ### 2.2 MainActivity.java
 
-The content of this file may vary with the kind of application you want to use. The setting must at least allow the use of Javascript ; in the example below, geolocation is also enable.
+The content of this file may vary with the kind of application you want to use. The setting must at least allow the use of Javascript ; in the example below, geolocation is also enabled.
 
 Keep the first line of the script (with the package name) and replace the rest with : 
 
