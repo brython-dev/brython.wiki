@@ -5,5 +5,6 @@ The first step is to install the latest version of Android Studio, and create a 
     application name  : NewBrythonApp
     company domain : brython
 
-Android Studio starts building the project and presents a window like this one :
+Android Studio starts building the project and presents a window like this one : 
+
 ![](http://brython.info/android/images/snapshot1.png)
