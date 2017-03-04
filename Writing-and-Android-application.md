@@ -45,7 +45,7 @@ The content of this file may vary with the kind of application you want to use. 
 
 Keep the first line of the script (with the package name) and replace the rest with : 
 
-import android.content.Context;
+    import android.content.Context;
     import android.support.v7.app.AppCompatActivity;
     import android.os.Bundle;
     import android.webkit.WebChromeClient;
