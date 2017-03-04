@@ -18,3 +18,22 @@ In "Customize the Activity" keep the default names and click "Finish".
 Android Studio starts building the project and presents a window like this one : 
 
 ![](http://brython.info/android/images/snapshot1.png)
+
+## 2. Customize settings
+
+Edit the file activity_main.xml and replace its content by
+
+    <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+         xmlns:tools="http://schemas.android.com/tools"
+         android:id="@+id/container"
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"
+         tools:context=".MainActivity">
+         tools:ignore="MergeRootFrame">
+         
+             <WebView
+             android:id="@+id/activity_main_webview"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent" />
+    </FrameLayout>
+
