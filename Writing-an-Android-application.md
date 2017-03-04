@@ -105,3 +105,25 @@ In the left menu, unfold `app/manifest` and double click on `AndroidManifest.xml
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+### 2.4 styles.xml
+
+The application uses a style, `NoTitleBar`, that must be defined in a file 
+`styles.xml`, accessible by unfolding `app/res/values`. We add the theme by
+adding a new `<style>` tag : 
+
+    <resources>
+    
+        <!-- Base application theme. -->
+        <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+            <!-- Customize your theme here. -->
+            <item name="colorPrimary">@color/colorPrimary</item>
+            <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+            <item name="colorAccent">@color/colorAccent</item>
+        </style>
+    
+        <!-- Theme with no title. -->
+        <style name="NoTitleBar" parent="Theme.AppCompat.NoActionBar">
+        </style>
+    
+    </resources>
