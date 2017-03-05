@@ -128,7 +128,7 @@ adding a new `<style>` tag :
     
     </resources>
 
-## 3. Deploy a Brython application
+## 3. Write a Brython application
 
 The Android application is stored in a specific directory in the file system ; it is shown in the title bar of Android Studio.
 
@@ -195,3 +195,15 @@ In this example, we only use `brython.js` and `index.html` holds a basic geoloca
     <p>Made with <a href="http://brython.info">Brython</a>
     </body>
     </html>
+
+## 4. Build the Android application (APK)
+
+To generate the Android executable (a file with the extension .apk), select Build / Build APK in Android Studio. When the file is generated, use "Show in explorer" to open the file system explorer at the location of the APK file, which is called `app-debug.apk`.
+
+## 5. Install the application on the smartphone
+
+Connect the Android smartphone to the PC with a cable and choose a location for the APK file, for instance __Download__, preferably in __Card__ if the smartphone has a memory card, otherwise in __Phone__. Use the file explorer to drag-and-drop `app-debug.apk` to this location.
+
+Open the Applications window on the smartphone and select an application to explore the local files ; usually __My Files__ is installed, otherwise download it from Google Play. With this application, navigate to the directory where __app-debug.apk__ has been installed, and click on it.
+
+You will get a message saying that the installation is blocked for security reasons ; select Parameters and check the "Unknown Sources" box. In the next page, select "Install", then "Open" to run the application.
