@@ -123,7 +123,7 @@ adding a new `<style>` tag :
         </style>
     
         <!-- Theme with no title. -->
-        <style name="NoTitleBar" parent="Theme.AppCompat.NoActionBar">
-        </style>
+        *<style name="NoTitleBar" parent="Theme.AppCompat.NoActionBar">
+        </style>*
     
     </resources>
