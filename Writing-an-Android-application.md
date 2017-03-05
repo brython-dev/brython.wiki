@@ -2,7 +2,7 @@ With Brython you can write applications in Python that run in modern browsers, i
 
 The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html). 
 
-## 1. Initializing the application
+## 1. Initialize the application
 
 Follow the instructions to create a new application in Android Studio. In this post, we suppose that you have entered :
 
@@ -135,7 +135,7 @@ adding a new `<style>` tag :
     
     </resources>
 
-## 3. Write a Brython application
+## 3. Write the Brython application
 
 Create a subdirectory `assets/www` in tha Android application directory. This is where we will store the Brython application. It includes at least `index.html` (the page loaded by the Android app) and `brython.js`, plus `brython_stdlib.js` if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
