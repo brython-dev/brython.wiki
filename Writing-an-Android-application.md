@@ -197,7 +197,7 @@ In this example, we only use `brython.js` and `index.html` holds a basic geoloca
     </div>
     
     <div id="map"></div>
-    <p>Made with <a href="http://brython.info">Brython</a>
+
     </body>
     </html>
 
