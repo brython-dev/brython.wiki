@@ -213,4 +213,4 @@ Open the Applications window on the smartphone and select an application to expl
 
 You will get a message saying that the installation is blocked for security reasons ; select Parameters and check the "Unknown Sources" box. In the next page, select "Install", then "Open" to run the application.
 
-The application is now featured in the Applications window, with the default Android icon, under the name specified in section `android:label` of __AndroidManifest.xml__.
+The application is now featured in the Applications window, with the default Android icon, under the name "Brython Geolocation", the one we specified in section `android:label` of __AndroidManifest.xml__.
