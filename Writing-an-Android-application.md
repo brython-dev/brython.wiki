@@ -93,7 +93,7 @@ Replace the content of the `<manifest>` tag by :
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Brython Application"
+        android:label="Brython Geolocation"
         android:supportsRtl="true"
         android:theme="@style/NoTitleBar">
         <activity android:name=".MainActivity">
