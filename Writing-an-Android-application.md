@@ -25,7 +25,7 @@ The application files are stored in a directory shown in the title bar of the An
 
 ### 2.1 activity_main.xml
 
-Edit the file `activity_main.xml` and replace its content by
+Edit the file __activity_main.xml__ and replace its content by
 
     <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
          xmlns:tools="http://schemas.android.com/tools"
