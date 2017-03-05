@@ -127,3 +127,71 @@ adding a new `<style>` tag :
         </style>
     
     </resources>
+
+## 3. Deploy a Brython application
+
+The Android application is stored in a specific directory in the file system ; it is shown in the title bar of Android Studio.
+
+Create a subdirectory `assets/www` in this directory. This is where we will store the Brython application. It includes at least `index.html` (the page loaded by the Android app) and `brython.js`, plus `brython_stdlib.js` if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
+
+In this example, we only use `brython.js` and `index.html` holds a basic geolocation application : 
+
+    <!doctype html>
+    <html>
+    <head>
+    <script type="text/javascript" src="brython.js"></script>
+    <style>
+    .rTable {
+        display: table;
+        width: 100%;
+    }
+    .rTableRow {
+        display: table-row;
+    }
+    .rTableHead {
+        display: table-cell;
+        padding: 3px 10px;
+        border: 0px
+    }
+    
+    </style>
+    </head>
+    <body onload="brython()">
+    
+    <script type="text/python">
+    from browser import document, window, html
+    
+    map = document["map"]
+        
+    def success(position):
+        lat = position.coords.latitude
+        long = position.coords.longitude
+        
+        # use Google Maps API to print a map
+        url = "http://maps.googleapis.com/maps/api/staticmap"
+        params = "markers=%f,%f&zoom=15&size=320x298&sensor=true" % (lat, long)
+        mapurl = url + "?" + params
+        
+        map.clear()
+        map <= html.IMG(src=mapurl)
+    
+    
+    def refresh(*args):
+        # cf. https://developer.mozilla.org/en-US/docs/Web/API/Geolocation
+        window.navigator.geolocation.getCurrentPosition(success)
+    
+    document["refresh"].bind("click", refresh)
+    refresh()
+    </script>
+    
+    <div class="rTable">
+      <div class="rTableRow">
+        <div class="rTableHead">Current location</div>
+        <div class="rTableHead" align="right"><button id="refresh">Refresh</button></div>
+      </div>
+    </div>
+    
+    <div id="map"></div>
+    <p>Made with <a href="http://brython.info">Brython</a>
+    </body>
+    </html>
