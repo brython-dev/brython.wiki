@@ -207,3 +207,5 @@ Connect the Android smartphone to the PC with a cable and choose a location for 
 Open the Applications window on the smartphone and select an application to explore the local files ; usually __My Files__ is installed, otherwise download it from Google Play. With this application, navigate to the directory where __app-debug.apk__ has been installed, and click on it.
 
 You will get a message saying that the installation is blocked for security reasons ; select Parameters and check the "Unknown Sources" box. In the next page, select "Install", then "Open" to run the application.
+
+The application is now featured in the Applications window, with the default Android icon, under the name specified in section `android:label` of __AndroidManifest.xml__.
