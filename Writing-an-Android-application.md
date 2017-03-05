@@ -69,9 +69,9 @@ Keep the first line of the script (with the package name) and replace the rest w
             WebSettings webSettings = mWebView.getSettings();
             // Enable Javascript
             webSettings.setJavaScriptEnabled(true);
+            webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
             // Enable geolocation
             webSettings.setGeolocationEnabled(true);
-            webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
     
             mWebView.setWebChromeClient(new WebChromeClient() {
                 // always accept geolocation
