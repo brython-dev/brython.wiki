@@ -110,8 +110,8 @@ Replace the content of the `<manifest>` tag by :
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
-You can change the value of the `android:label` section : it is the name of
-the application on the Android smartphone when it will be installed.
+The value of `android:label` will be the name of the application on the Android 
+smartphone when it is installed.
 
 ### 2.4 styles.xml
 
