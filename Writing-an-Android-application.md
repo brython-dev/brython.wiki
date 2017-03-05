@@ -19,6 +19,8 @@ Android Studio starts building the project and presents a window like this one :
 
 ![](http://brython.info/android/images/snapshot1.png)
 
+The application files are stored in a directory shown in the title bar of the Android Studio window. In the rest of this page, you can edit the files either in Android Studio or in any text editor.
+
 ## 2. Customize settings
 
 ### 2.1 activity_main.xml
