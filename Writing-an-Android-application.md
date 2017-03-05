@@ -203,11 +203,11 @@ In this example, we only use __brython.js__ and __index.html__ holds a basic geo
 
 ## 4. Build the Android application (APK)
 
-To generate the Android executable (a file with the extension .apk), select Build / Build APK in Android Studio. When the file is generated, use "Show in explorer" to open the file system explorer at the location of the APK file, which is called `app-debug.apk`.
+To generate the Android executable (a file with the extension __.apk__), select Build / Build APK in Android Studio. When the file is generated, use "Show in explorer" to open the file system explorer at the location of the APK file, which is called __app-debug.apk__.
 
 ## 5. Install the application on the smartphone
 
-Connect the Android smartphone to the PC with a cable and choose a location for the APK file, for instance __Download__, preferably in __Card__ if the smartphone has a memory card, otherwise in __Phone__. Use the file explorer to drag-and-drop `app-debug.apk` to this location.
+Connect the Android smartphone to the PC with a cable and choose a location for the APK file, for instance __Download__, preferably in __Card__ if the smartphone has a memory card, otherwise in __Phone__. Use the file explorer to drag-and-drop __app-debug.apk__ to this location.
 
 Open the Applications window on the smartphone and select an application to explore the local files ; usually __My Files__ is installed, otherwise download it from Google Play. With this application, navigate to the directory where __app-debug.apk__ has been installed, and click on it.
 
