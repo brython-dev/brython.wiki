@@ -11,6 +11,7 @@ Featured links :
 * [Brython videos and talks](Brython videos and talks)
 * [Share your Brython snippet](Share your Brython snippet)
 * [BREPs (BRython Enhancement Proposals)](BRython Enhancement Proposals (BREPs)) 
+* [Writing an Android Application](Writing an Android application)
 * [Webapps for Firefox OS](FirefoxOS)
 * [Packages for Brython](Packages)
 
