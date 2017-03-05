@@ -115,8 +115,8 @@ smartphone when it is installed.
 
 ### 2.4 styles.xml
 
-The application uses a style, `NoTitleBar`, that must be defined in a file 
-`styles.xml`, accessible by unfolding `app/res/values`. We add the theme by
+The application uses a style, `NoTitleBar`, that must be defined in the file 
+__styles.xml__, in the subdirectory __res/values__. We add the theme by
 adding a new `<style>` tag : 
 
     <resources>
