@@ -67,9 +67,11 @@ Keep the first line of the script (with the package name) and replace the rest w
             mWebView = (WebView) findViewById(R.id.activity_main_webview);
     
             WebSettings webSettings = mWebView.getSettings();
+
             // Enable Javascript
             webSettings.setJavaScriptEnabled(true);
             webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
+
             // Enable geolocation
             webSettings.setGeolocationEnabled(true);
     
