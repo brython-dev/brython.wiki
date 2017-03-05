@@ -137,9 +137,7 @@ adding a new `<style>` tag :
 
 ## 3. Write a Brython application
 
-The Android application is stored in a specific directory in the file system ; it is shown in the title bar of Android Studio.
-
-Create a subdirectory `assets/www` in this directory. This is where we will store the Brython application. It includes at least `index.html` (the page loaded by the Android app) and `brython.js`, plus `brython_stdlib.js` if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
+Create a subdirectory `assets/www` in tha Android application directory. This is where we will store the Brython application. It includes at least `index.html` (the page loaded by the Android app) and `brython.js`, plus `brython_stdlib.js` if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
 In this example, we only use `brython.js` and `index.html` holds a basic geolocation application : 
 
