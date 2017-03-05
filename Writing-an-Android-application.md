@@ -88,7 +88,7 @@ Keep the first line of the script (with the package name) and replace the rest w
 
 ### 2.3 AndroidManifest.xml
 
-In the left menu, unfold `app/manifest` and double click on `AndroidManifest.xml`. Replace the content of the `<manifest>` tag by : 
+Replace the content of the `<manifest>` tag by : 
 
     <application
         android:allowBackup="true"
