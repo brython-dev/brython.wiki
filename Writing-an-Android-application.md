@@ -83,6 +83,8 @@ Keep the first line of the script (with the package name) and replace the rest w
             });
             Context context = getApplicationContext();
             mWebView.getSettings().setGeolocationDatabasePath( context.getFilesDir().getPath() );
+
+            // WebView entry point
             mWebView.loadUrl("file:///android_asset/www/index.html");
         }
     
