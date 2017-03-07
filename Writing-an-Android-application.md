@@ -139,7 +139,7 @@ adding a new `<style>` tag :
 
 ## 3. Write the Brython application
 
-Create a subdirectory __assets/www__ in tha Android application directory. This is where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
+Create a subdirectory __assets/www__ in the Android application directory. This is where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
 In this example, we only use __brython.js__ and __index.html__ holds a basic geolocation application : 
 
