@@ -7,10 +7,9 @@ The [Brython site](http://www.brython.info) provides documentation and online wo
 Featured links :
 
 * [How Brython works](How-Brython-works) Information for developers
-* [Brython in the wild](Brython in the wild) Some examples showing the use of Brython
-* [Brython videos and talks](Brython videos and talks)
-* [Share your Brython snippet](Share your Brython snippet)
-* [BREPs (BRython Enhancement Proposals)](BRython Enhancement Proposals (BREPs)) 
+* [Brython in the wild](Brython-in-the-wild) Some examples showing the use of Brython
+* [Brython videos and talks](Brython-videos-and-talks)
+* [Share your Brython snippet](Share-your-Brython-snippet)
 * [Writing an Android Application](Writing an Android application)
 * [Webapps for Firefox OS](FirefoxOS)
 * [Packages for Brython](Packages)
