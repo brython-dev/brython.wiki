@@ -10,8 +10,7 @@ Featured links :
 * [Brython in the wild](Brython-in-the-wild) Some examples showing the use of Brython
 * [Brython videos and talks](Brython-videos-and-talks)
 * [Share your Brython snippet](Share-your-Brython-snippet)
-* [Writing an Android Application](Writing an Android application)
-* [Webapps for Firefox OS](FirefoxOS)
+* [Writing an Android Application](Writing-an-Android-application)
 * [Packages for Brython](Packages)
 
 Related projects :
