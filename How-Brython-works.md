@@ -124,7 +124,7 @@ factory function :
             __class__: $B.type,
             __name__: class_obj.name
         }
-        factory.$dict.__mro__ = [factory.$dict, object.$dict]
+        factory.$dict.__mro__ = [object.$dict]
     
         return factory
     }
