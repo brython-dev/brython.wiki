@@ -49,4 +49,4 @@ A list of apps powered by Brython:
 
 * http://www.mclibre.org/consultar/python/ Introducción a la programación con Python : course in Spanish, [introduction to Brython](http://www.mclibre.org/consultar/python/lecciones/brython_1.html) and a few examples, eg [SVG graphics](http://www.mclibre.org/consultar/python/ejercicios/ej_svg_1.html)
 
-* https://chfw.github.io/pyecharts.js/ is a Brython port of [pyecharts](https://github.com/chenjiandongx/pyecharts), bringing Python binding for [ECharts.js](https://github.com/ecomfe/echarts), which does interactive charting and visualization for browsers. pyecharts.js is packed up by [brython-patck](https://github.com/chfw/brython-pack).
+* https://chfw.github.io/pyecharts.js/ is a Brython port of [pyecharts](https://github.com/chenjiandongx/pyecharts), bringing Python binding for [ECharts.js](https://github.com/ecomfe/echarts), which does interactive charting and visualization for browsers. pyecharts.js is packed up by [brython-pack](https://github.com/chfw/brython-pack).
