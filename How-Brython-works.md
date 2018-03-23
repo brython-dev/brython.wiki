@@ -92,51 +92,28 @@ Python floats are implemented as instances of the Javascript `Number` class.
 
 #### Other types
 
-All other Python classes (builtin or user-defined) are implemented with 2
-Javascript objects :
-- a _factory function_ to create instances of the class
-- a _class dictionary_, ie an object that holds the class attributes and methods
+All other Python classes (builtin or user-defined) are implemented as a
+Javascript object that holds the class attributes and methods.
 
-The objects are distinct in Brython code for clarity, but each one references
-the other : the class dictionary is the attribute `$dict` of the factory function,
-the factory function is the attribute `$factory` of the class dictionary.
+A minimal implementation of a class is done by such code : 
 
-A minimal implementation of a class is done by such code, which returns the 
-factory function : 
-
-    $B.make_class = function(class_obj){
-        // class_obj has at least an attribute "name", and possibly an attribute
-        // init
+    $B.make_class = function(name, factory){
+        // Buils a basic class object
     
-        function factory(){
-            var res = {__class__: factory.$dict}
-            if(class_obj.init){
-                class_obj.init.apply(null, 
-                    [res].concat(Array.prototype.slice.call(arguments)))
-            }
-            return res
+        var A = {
+            __class__: _b_.type,
+            __mro__: [object],
+            __name__: name,
+            $is_class: true
         }
     
-        factory.__class__ = $B.$factory
+        A.$factory = factory
     
-        factory.$dict = {
-            $factory: factory,
-            __class__: $B.type,
-            __name__: class_obj.name
-        }
-        factory.$dict.__mro__ = [object.$dict]
-    
-        return factory
+        return A
     }
 
-Each object in this code has an attribute `__class__` :
-
-- factory functions all have the same `__class__` attribute, 
-`__BRYTHON__.$factory`, defined in _py_type.js_
-- class dictionaries all have the same `__class__` attribute, 
-`__BRYTHON__.$type`, also defined in _py_type.js_
-- instances of a class have `__class__` set to the class dictionary (see
-the first line of the function `factory()` above)
+_factory_ is the function that creates instances of the class. The instances
+have an attribute `__class__` set to the class object.
 
 The class dictionary has an attribute `__mro__`, a list of the classes 
 used for attribute resolution on instances of the class.
