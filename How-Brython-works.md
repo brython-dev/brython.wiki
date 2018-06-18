@@ -174,7 +174,7 @@ for `def f(x, y=1):`
 
 ```javascript
 var $ns = $B.args("f", 2, {x:null: y:null}, ['x', 'y'], arguments, 
-    {y: 2}, null, null)
+    {y: 1}, null, null)
 ```
 
 for `def f(x, *t)`:
@@ -187,7 +187,7 @@ for `def f(x, y=1, *t, **d)`:
 
 ```javascript
 var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments, 
-    {y: 2}, "t", "d")
+    {y: 1}, "t", "d")
 ```
 
 `$B.args` checks the arguments passed to the function and raises 
