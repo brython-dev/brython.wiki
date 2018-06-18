@@ -214,7 +214,7 @@ is actually a call to a function : `check('a', X['a'])` where `X` is the block n
 object. `check(name, obj)` is a function that checks if `obj` is undefined, and
 if so, throws a `NameError` or `UnboundLocalError` for the name. This is done
 because if a name is bound somewhere in a block, it may not have yet been bound 
-when it it referenced, for instance in examples like : 
+when it is referenced, for instance in examples like : 
 
 ```python
 # example 1 : raises NameError
