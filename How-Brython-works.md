@@ -98,7 +98,7 @@ Javascript object that holds the class attributes and methods.
 A minimal implementation of a class is done by such code : 
 
     $B.make_class = function(name, factory){
-        // Buils a basic class object
+        // Builds a basic class object
     
         var A = {
             __class__: _b_.type,
@@ -210,8 +210,8 @@ is generally possible to know in which block a name is bound. It is translated
 as the attribute of the same name of the block names object.
 
 When the name is _referenced_ (eg `print(x)`) and not _bound_ (eg `x = 1`), the translation
-is actually a call to a function : `check('a', X['a'])` where `X` is the block names
-object. `check(name, obj)` is a function that checks if `obj` is undefined, and
+is actually a call to a function : `check_def('a', X['a'])` where `X` is the block names
+object. `check_def(name, obj)` is a function that checks if `obj` is undefined, and
 if so, throws a `NameError` or `UnboundLocalError` for the name. This is done
 because if a name is bound somewhere in a block, it may not have yet been bound 
 when it is referenced, for instance in examples like : 
