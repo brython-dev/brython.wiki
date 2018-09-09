@@ -18,9 +18,10 @@ A list of apps powered by Brython:
 
 * http://mathsanswers.org.uk/demos/norbinpo/index.html (Graphs of Probability Distributions)
 
-* - http://hamwaves.com/lpda/ (Log-Periodic Dipole Array Calculator)
-  - http://hamwaves.com/zc.circular/ (Parallel Circular Conductor Transmission Line Calculator)
-  - http://hamwaves.com/zc.square/ (Parallel Square Conductor Transmission Line Calculator)
+* - https://hamwaves.com/lpda/ (Log-Periodic Dipole Array Calculator)
+  - https://hamwaves.com/zc.circular/ (Parallel Circular Conductor Transmission Line Calculator)
+  - https://hamwaves.com/zc.square/ (Parallel Square Conductor Transmission Line Calculator)
+  - https://hamwaves.com/zc.star_quad/ (Star Quad Transmission Line Calculator)
 
 * http://raspberry-python.blogspot.fr/2013/08/a-python-interactive-console-in-my-blog.html (Do you want an interactive console in your blog?)
 
