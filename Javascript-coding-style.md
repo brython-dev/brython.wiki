@@ -10,10 +10,12 @@ PRs that don't follow them will be accepted anyway :-)
 - don't end lines with ;
 
 No:
+
     x = "a";
     y = "b";
 
 Yes:
+
     x = "a"
     y = "b"
 
