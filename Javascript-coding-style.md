@@ -104,3 +104,14 @@ Yes:
     if(x < 1){y = 0}
 ```
 
+- one space after "," or ":", none before
+
+No:
+```javascript
+    t = {"a":1,"b":2}
+    t = {"a" : 1 , "b" : 2}
+```
+Yes:
+```javascript
+    t = {"a": 1, "b": 2}
+```
