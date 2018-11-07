@@ -1,5 +1,3 @@
-Javascript coding style for Brython
-
 Here are guidelines for the Javascript programs used by Brython.
 PRs that don't follow them will be accepted anyway :-)
 
