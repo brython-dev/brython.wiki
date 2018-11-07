@@ -10,10 +10,10 @@ PRs that don't follow them will be accepted anyway :-)
 - don't end lines with ;
 
 No:
-
+```javascript
     x = "a";
     y = "b";
-
+```
 Yes:
 
     x = "a"
@@ -22,28 +22,34 @@ Yes:
 - preferably don't put several statements on the same line separated by ";", insert a new line instead
 
 No:
+
     x = "a"; y = "b";
 
 Yes:
+
     x = "a"
     y = "b"
 
 - no space between if, for, while etc. and the parenthesis
 
 No:
+
     if (condition)
 
 Yes:
+
     if(condition)
 
 - no space between the closing parenthesis and the following curly brace
 
 No:
+
     while (condition) {
         do_something
     }
 
 Yes:
+
     while(condition){
         do_something
     }
@@ -51,17 +57,21 @@ Yes:
 - for lines that start or end with a curly brace, no space after or before
 
 No:
+
     } else {
 
 Yes:
+
     }else{
 
 - if ";" is used, no whitespace before, one after
 
 No:
+
     for(var i = 0;i < 10;i++)
 
 Yes:
+
     for(var i = 0; i < 10; i++)
 
 - always use the curly braces for code blocks, don't use indentation
