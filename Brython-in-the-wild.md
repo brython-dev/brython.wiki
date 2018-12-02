@@ -64,3 +64,4 @@ A list of apps powered by Brython:
   - [Sandbox Platformer Game](https://runpython.org/?user=BrythonServer&repo=Platformer&name=platformer.py)
   - [Spacewar Clone](https://runpython.org/?user=BrythonServer&repo=Spacewar&name=spacewar.py)
   - A [mini-course on rocket science](https://docs.google.com/document/d/1i4dq-tD1eKU6At5YwYgOLNBhwHPacNjN4xRl16iMG7w/edit#) using runpython.org, ggame, and Brython.
+  - An [introductory Python course](https://github.com/HHS-IntroProgramming/Standards-and-Syllabus/wiki) using runpython.org, ggame, and Brython.
