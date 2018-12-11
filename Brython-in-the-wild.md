@@ -8,7 +8,7 @@ A list of apps powered by Brython:
 
 * https://github.com/jsbueno/browser_invaders Browser Invaders ! by João Sebastião de Oliveira Bueno
 
-* http://www.cs.cmu.edu/~112/index.html Carnegie Mellon University using Brython (See HTML Source - **no Brython?**)
+* https://academy.cs.cmu.edu/ Carnegie Mellon University using Brython
 
 * - http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
   - http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
