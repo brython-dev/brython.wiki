@@ -19,6 +19,7 @@ A list of apps powered by Brython:
 * http://mathsanswers.org.uk/demos/norbinpo/ (Compare graphs of Binomial, Poisson and Normal Distributions)
 * http://mathsanswers.org.uk/games/squares/ (Game - Place counters to form a square before your opponent does)
 * http://mathsanswers.org.uk/games/dominate/ (Game - Place dominoes so that the totals in each row and column are correct)
+* http://mathsanswers.org.uk/investigations/tessmaker/ (Design and save tessellations in the style of M C Escher)
 
 * - https://hamwaves.com/qoil/ RF Inductance Calculator; This calculator solves a number of transcendental equations using numerical zero finders.
   - https://hamwaves.com/lpda/ Log-Periodic Dipole Array Calculator
