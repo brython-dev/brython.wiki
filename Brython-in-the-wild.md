@@ -4,11 +4,11 @@ A list of apps powered by Brython:
 
 * https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
 
-* http://kerlam.pythonanywhere.com/plugins/game/ A bêta platform test ! By Kerlam Studio ( Code Source : http://kerlam.pythonanywhere.com/media/js/game.py )
+* http://kerlam.pythonanywhere.com/plugins/game/ A bêta platform test ! By Kerlam Studio ( Code Source : http://kerlam.pythonanywhere.com/media/js/game.py ) **[Broken links?]**
 
-* http://pion.com.br/browser_invaders/ Browser Invaders ! by João Sebastião de Oliveira Bueno ([repo here](https://github.com/jsbueno/browser_invaders))
+* https://github.com/jsbueno/browser_invaders Browser Invaders ! by João Sebastião de Oliveira Bueno
 
-* http://www.cs.cmu.edu/~112/index.html Carnegie Mellon University using Brython (See HTML Source)
+* http://www.cs.cmu.edu/~112/index.html Carnegie Mellon University using Brython (See HTML Source - **no Brython?**)
 
 * - http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
   - http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
@@ -31,7 +31,7 @@ A list of apps powered by Brython:
 
 * http://alexstroubleshooting.blogspot.com.es/2013/11/two-way-data-binding-in-brython.html (Brython meets Knockout.js)
 
-* http://www.ifsc.usp.br/~htpoligo/about.html (A primer design tool for high-throughput gene cloning and site-directed mutagenesis)
+* http://www.ifsc.usp.br/~htpoligo/about.html (A primer design tool for high-throughput gene cloning and site-directed mutagenesis) **[Broken link?]**
 
 * http://jsdo.it/ohisama1/tnRN (FizzBuzz solved in Brython)
 
@@ -41,14 +41,15 @@ A list of apps powered by Brython:
   - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
   - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
   - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
+  - **[googledrive links broken, github repos OK]**
 
 * http://curious-electric.com/brython-playground (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
 
-* http://kikocorreoso.bitbucket.org/pyfiddle (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/))
+* http://kikocorreoso.bitbucket.org/pyfiddle (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/)) **[Broken link?]**
 
-* http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder))
+* http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder)) **[Broken link?]**
 
-* http://pilas-editor.com.ar (Learn programming online with Python and videogames. Spanish)
+* http://pilas-editor.com.ar (Learn programming online with Python and videogames. Spanish) **[Broken link?]**
 
 * https://github.com/daGrevis/pong-py (Pong game made with Brython [showed at Python Latvia](http://python.lv/tag/brython.html))
 
