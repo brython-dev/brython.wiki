@@ -4,8 +4,6 @@ A list of apps powered by Brython:
 
 * https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
 
-* http://kerlam.pythonanywhere.com/plugins/game/ A bêta platform test ! By Kerlam Studio ( Code Source : http://kerlam.pythonanywhere.com/media/js/game.py ) **[Broken links?]**
-
 * https://github.com/jsbueno/browser_invaders Browser Invaders ! by João Sebastião de Oliveira Bueno
 
 * https://academy.cs.cmu.edu/ Carnegie Mellon University using Brython
@@ -31,25 +29,18 @@ A list of apps powered by Brython:
 
 * http://alexstroubleshooting.blogspot.com.es/2013/11/two-way-data-binding-in-brython.html (Brython meets Knockout.js)
 
-* http://www.ifsc.usp.br/~htpoligo/about.html (A primer design tool for high-throughput gene cloning and site-directed mutagenesis) **[Broken link?]**
-
 * http://jsdo.it/ohisama1/tnRN (FizzBuzz solved in Brython)
 
 * http://reeborg.ca/world.html, http://reeborg.ca/docs/begin_py_en/ (Learn Python interactively)
 
-* - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/todo_bootstrapped.html (TO-DO app, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/puzzle_bootstrapped.html (A drag&drop puzzle game, you should reload the page to see it in action, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/hangman_bootstrapped.html (A hangman game, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-  - https://googledrive.com/host/0B4OEtv-kAaTBSllJM19hdkpCeTQ/colors_bootstrapped.html (Click to see the magic, [code repo](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps))
-  - **[googledrive links broken, github repos OK]**
+* - TO-DO app
+  - A drag&drop puzzle game
+  - A hangman game
+  - Changing colours [code repo for all of these](https://github.com/kikocorreoso/Brython-PyConES-2013/tree/master/apps)
 
 * http://curious-electric.com/brython-playground (A poor man jsfiddle/codepen/... clone, [code repo](https://github.com/dirkk0/brython-playground))
 
-* http://kikocorreoso.bitbucket.org/pyfiddle (Another poor man jsfiddle/codepen/... clone, [code repo](https://bitbucket.org/kikocorreoso/kikocorreoso.bitbucket.org/src/)) **[Broken link?]**
-
-* http://kitakitsune.org/argparse_builder/argparse_builder.html (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder)) **[Broken link?]**
-
-* http://pilas-editor.com.ar (Learn programming online with Python and videogames. Spanish) **[Broken link?]**
+* http://kitakitsune.org/argparse_builder (Python argparse builder, [code repo](https://github.com/Bystroushaak/argparse_builder))
 
 * https://github.com/daGrevis/pong-py (Pong game made with Brython [showed at Python Latvia](http://python.lv/tag/brython.html))
 
