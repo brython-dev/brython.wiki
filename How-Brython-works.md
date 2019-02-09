@@ -203,8 +203,8 @@ t` and `d`.
 Name resolution
 ---------------
 
-A Python program is divided in blocks : modules, functions, classes. For each
-block, Brython defines a Javascript variable that will hold all the names
+A Python program is divided in blocks : modules, functions, classes, comprehensions.
+For each block, Brython defines a Javascript variable that will hold all the names
 bound in the block (we call it the "block names object").
 
 Based on lexical analysis, including the `global` and `nonlocal` keywords, it
