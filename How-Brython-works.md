@@ -33,7 +33,9 @@ internal objects needed to run Python scripts.
 
 The function `brython()` inspects all the scripts in the page ; for those that
 have the type `text/python`, it reads the Python source code, translates it to
-Javascript, and runs this script by a Javascript `eval()`.
+Javascript, and runs this script by a Javascript `eval()` or 
+`new Function(func_name, source)(module)` (second form to avoid memory leaks
+on some browsers).
 
 If the `<script>` tag has an attribute `src`, an Ajax call is performed to
 get the content of the file at the specified url, and its source is converted
