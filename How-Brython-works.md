@@ -53,7 +53,7 @@ The translation to Javascript takes the following steps :
   code.
 
 All this is done in the script __py2js.js__ :
-- function `brython()` is the last one in the script
+- function `brython()` is one of the last ones in the script
 - translation is done by function `py2js()`
 - this function calls the tokenizer : function `tokenize()`
 - the tokenizer builds a tree made of instances of the class `$Node`
