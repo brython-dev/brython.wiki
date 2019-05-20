@@ -1,4 +1,5 @@
-* [Brython: Not Celtic, Pythonic ! Françosi Dion at South East Linux Fest, June 2014](https://www.youtube.com/watch?v=w7Ag61tfeuQ) [VIDEO]
+* [Tutorials by Hamza El Bouti, 2019](https://www.youtube.com/watch?v=BX7Ku5k5Lgg)[VIDEO]
+* [Brython: Not Celtic, Pythonic ! François Dion at South East Linux Fest, June 2014](https://www.youtube.com/watch?v=w7Ag61tfeuQ) [VIDEO]
 
 * [PyConFr 2014, Brython (Python dans le navigateur)](http://brython.info/slideshow/fr/brython_pycon.html) [slideshow]
 
