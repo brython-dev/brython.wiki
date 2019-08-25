@@ -1,3 +1,4 @@
+* [Presentation at Python Meetup in Cheliabinsk, Russia, by Alexei Komissarov, August 2019](https://www.youtube.com/watch?v=zNdBeG0nUaw) [VIDEO]
 * [Tutorials by Hamza El Bouti, 2019](https://www.youtube.com/watch?v=BX7Ku5k5Lgg) [VIDEO]
 
 * [Simple Game Engine with Brython and HTML5 Canvas, by David Kwast, 2018](https://www.youtube.com/watch?v=PGr97p_hI1g) [VIDEO]
