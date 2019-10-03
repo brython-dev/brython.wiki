@@ -1,4 +1,4 @@
-* [Run Python in the browser (tutorial)](https://www.youtube.com/watch?v=dFNXwq5kmNk, by Hugo, from Portugal) [VIDEO]
+* [Run Python in the browser](https://www.youtube.com/watch?v=dFNXwq5kmNk, by Hugo, from Portugal) [VIDEO]
 
 * [Presentation at Python Meetup in Cheliabinsk, Russia, by Alexei Komissarov, August 2019](https://www.youtube.com/watch?v=zNdBeG0nUaw) [VIDEO]
 
