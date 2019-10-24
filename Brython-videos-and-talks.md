@@ -1,4 +1,4 @@
-* [Brython aneb použití jazyka Python ve skriptech přímo v prohlížeči, by Pavel Tišnovský](https://www.root.cz/clanky/brython-aneb-pouziti-jazyka-python-ve-skriptech-primo-v-prohlizeci)
+* [Brython aneb použití jazyka Python ve skriptech přímo v prohlížeči, by Pavel Tišnovský, October 2019](https://www.root.cz/clanky/brython-aneb-pouziti-jazyka-python-ve-skriptech-primo-v-prohlizeci)
 
 * [Run Python in the browser, by Hugo, from Portugal](https://www.youtube.com/watch?v=dFNXwq5kmNk) [VIDEO]
 
