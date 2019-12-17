@@ -1,6 +1,6 @@
 With Brython you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android applications : this page explains how to do it, taking the example of a basic "Hello world" application.
 
-The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html). 
+The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html).  This page refers to version 3.5.3
 
 ## 1. Initialize the application
 
