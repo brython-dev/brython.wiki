@@ -1,4 +1,4 @@
-With Brython you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android applications : this page explains how to do it, taking the example of a basic geolocation application.
+With Brython you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android applications : this page explains how to do it, taking the example of a basic "Hello world" application.
 
 The first step is to install the latest version of [Android Studio](https://developer.android.com/studio/index.html). 
 
@@ -47,15 +47,13 @@ The content of this file may vary with the kind of application you want to use. 
 
 Keep the first line of the script (with the package name) and replace the rest with : 
 
-    import android.content.Context;
-    import android.support.v7.app.AppCompatActivity;
+    import android.app.Activity;
     import android.os.Bundle;
     import android.webkit.WebChromeClient;
     import android.webkit.WebSettings;
     import android.webkit.WebView;
-    import android.webkit.GeolocationPermissions;
     
-    public class MainActivity extends AppCompatActivity {
+    public class MainActivity extends Activity {
     
         private WebView mWebView;
     
@@ -67,25 +65,14 @@ Keep the first line of the script (with the package name) and replace the rest w
             mWebView = (WebView) findViewById(R.id.activity_main_webview);
     
             WebSettings webSettings = mWebView.getSettings();
-
+    
             // Enable Javascript
             webSettings.setJavaScriptEnabled(true);
+            mWebView.setWebChromeClient(new WebChromeClient());
             webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
-
-            // Enable geolocation
-            webSettings.setGeolocationEnabled(true);
     
-            mWebView.setWebChromeClient(new WebChromeClient() {
-                // always accept geolocation
-                public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
-                    callback.invoke(origin, true, false);
-                }
-            });
-            Context context = getApplicationContext();
-            mWebView.getSettings().setGeolocationDatabasePath( context.getFilesDir().getPath() );
-
             // WebView entry point
-            mWebView.loadUrl("file:///android_asset/www/index.html");
+            mWebView.loadUrl("file:///android_asset/hello.html");
         }
     
     }
@@ -94,10 +81,11 @@ Keep the first line of the script (with the package name) and replace the rest w
 
 Replace the content of the `<manifest>` tag by : 
 
+```xml
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Brython Geolocation"
+        android:label="Brython Hello"
         android:supportsRtl="true"
         android:theme="@style/NoTitleBar">
         <activity android:name=".MainActivity">
@@ -110,7 +98,7 @@ Replace the content of the `<manifest>` tag by :
     </application>
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+```
 
 The value of `android:label` will be the name of the application on the Android 
 smartphone when it is installed.
@@ -139,69 +127,38 @@ adding a new `<style>` tag :
 
 ## 3. Write the Brython application
 
-Create a subdirectory __assets/www__ in the Android application directory. This is where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
+In the panel at the left of the Android studio, right-click on the "app" directory and click on New > Folder > Assets folder. Keep "main" in "Target source set" and click "Finish". 
 
-In this example, we only use __brython.js__ and __index.html__ holds a basic geolocation application : 
+This creates the folder app/src/main/assets where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
-    <!doctype html>
-    <html>
-    <head>
-    <script type="text/javascript" src="brython.js"></script>
-    <style>
-    .rTable {
-        display: table;
-        width: 100%;
-    }
-    .rTableRow {
-        display: table-row;
-    }
-    .rTableHead {
-        display: table-cell;
-        padding: 3px 10px;
-        border: 0px
-    }
-    
-    </style>
-    </head>
-    <body onload="brython()">
-    
-    <script type="text/python">
-    from browser import document, window, html
-    
-    map = document["map"]
-        
-    def success(position):
-        lat = position.coords.latitude
-        long = position.coords.longitude
-        
-        # use Google Maps API to print a map
-        url = "http://maps.googleapis.com/maps/api/staticmap"
-        params = "markers=%f,%f&zoom=15&size=320x298&sensor=true" % (lat, long)
-        mapurl = url + "?" + params
-        
-        map.clear()
-        map <= html.IMG(src=mapurl)
-    
-    
-    def refresh(*args):
-        # cf. https://developer.mozilla.org/en-US/docs/Web/API/Geolocation
-        window.navigator.geolocation.getCurrentPosition(success)
-    
-    document["refresh"].bind("click", refresh)
-    refresh()
-    </script>
-    
-    <div class="rTable">
-      <div class="rTableRow">
-        <div class="rTableHead">Current location</div>
-        <div class="rTableHead" align="right"><button id="refresh">Refresh</button></div>
-      </div>
-    </div>
-    
-    <div id="map"></div>
+In this example, we only use __brython.js__ and __index.html__ holds a basic "Hello" application : 
 
-    </body>
-    </html>
+```xml
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hello world</title>
+<meta charset="utf-8">
+<script type="text/javascript" src="brython.js"></script>
+
+</head>
+
+<body onload="brython(1)">
+
+<script type="text/python">
+from browser import document, alert
+
+def echo(ev):
+    alert("Hello {} !".format(document["zone"].value))
+
+document["test"].bind("click", echo)
+</script>
+<p>Your name is : <input id="zone" autocomplete="off">
+<button id="test">click !</button>
+</body>
+
+</html>
+```
 
 ## 4. Build the Android application (APK)
 
