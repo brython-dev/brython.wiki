@@ -46,7 +46,7 @@ Edit the file __activity_main.xml__ and replace its content by
 
 ### 2.2 MainActivity.java
 
-The content of this file may vary with the kind of application you want to use. The setting must at least allow the use of Javascript ; in the example below, geolocation is also enabled.
+The content of this file may vary with the kind of application you want to use. The setting must at least allow the use of Javascript.
 
 Keep the first line of the script (with the package name) and replace the rest with : 
 
@@ -179,4 +179,4 @@ Open the Applications window on the smartphone and select an application to expl
 
 You will get a message saying that the installation is blocked for security reasons ; select Parameters and check the "Unknown Sources" box. In the next page, select "Install", then "Open" to run the application.
 
-The application is now featured in the Applications window, with the default Android icon, under the name "Brython Geolocation", the one we specified in section `android:label` of __AndroidManifest.xml__.
+The application is now featured in the Applications window, with the default Android icon, under the name "Brython Hello", the one we specified in section `android:label` of __AndroidManifest.xml__.
