@@ -169,7 +169,7 @@ document["test"].bind("click", echo)
 
 ## 4. Build the Android application (APK)
 
-To generate the Android executable (a file with the extension __.apk__), select Build / Build APK in Android Studio. When the file is generated, use "Show in explorer" to open the file system explorer at the location of the APK file, which is called __app-debug.apk__.
+To generate the Android executable (a file with the extension __.apk__), select _Build > Build Bundle(s) / APK(s) > Build APK_ in Android Studio. When the file is generated, use "Show in explorer" to open the file system explorer at the location of the APK file, which is called __app-debug.apk__.
 
 ## 5. Install the application on the smartphone
 
