@@ -27,19 +27,22 @@ The application files are stored in a directory shown in the title bar of the An
 
 Edit the file __activity_main.xml__ and replace its content by
 
-    <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-         xmlns:tools="http://schemas.android.com/tools"
-         android:id="@+id/container"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         tools:context=".MainActivity">
-         tools:ignore="MergeRootFrame">
-         
-             <WebView
-             android:id="@+id/activity_main_webview"
-             android:layout_width="match_parent"
-             android:layout_height="match_parent" />
-    </FrameLayout>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    tools:ignore="MergeRootFrame">
+
+    <WebView
+        android:id="@+id/activity_main_webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</FrameLayout>
+```
 
 ### 2.2 MainActivity.java
 
@@ -47,35 +50,37 @@ The content of this file may vary with the kind of application you want to use. 
 
 Keep the first line of the script (with the package name) and replace the rest with : 
 
-    import android.app.Activity;
-    import android.os.Bundle;
-    import android.webkit.WebChromeClient;
-    import android.webkit.WebSettings;
-    import android.webkit.WebView;
-    
-    public class MainActivity extends Activity {
-    
-        private WebView mWebView;
-    
-        @Override
-        protected void onCreate(Bundle savedInstanceState) {
-            super.onCreate(savedInstanceState);
-            setContentView(R.layout.activity_main);
-    
-            mWebView = (WebView) findViewById(R.id.activity_main_webview);
-    
-            WebSettings webSettings = mWebView.getSettings();
-    
-            // Enable Javascript
-            webSettings.setJavaScriptEnabled(true);
-            mWebView.setWebChromeClient(new WebChromeClient());
-            webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
-    
-            // WebView entry point
-            mWebView.loadUrl("file:///android_asset/hello.html");
-        }
-    
+```java
+import android.app.Activity;
+import android.os.Bundle;
+import android.webkit.WebChromeClient;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+
+public class MainActivity extends Activity {
+
+    private WebView mWebView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        mWebView = (WebView) findViewById(R.id.activity_main_webview);
+
+        WebSettings webSettings = mWebView.getSettings();
+
+        // Enable Javascript
+        webSettings.setJavaScriptEnabled(true);
+        mWebView.setWebChromeClient(new WebChromeClient());
+        webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
+
+        // WebView entry point
+        mWebView.loadUrl("file:///android_asset/hello.html");
     }
+
+}
+```
 
 ### 2.3 AndroidManifest.xml
 
@@ -109,6 +114,7 @@ The application uses a style, `NoTitleBar`, that must be defined in the file
 __styles.xml__, in the subdirectory __res/values__. We add the theme by
 adding a new `<style>` tag : 
 
+```xml
     <resources>
     
         <!-- Base application theme. -->
@@ -124,12 +130,13 @@ adding a new `<style>` tag :
         </style>
     
     </resources>
+```
 
 ## 3. Write the Brython application
 
 In the panel at the left of the Android studio, right-click on the "app" directory and click on New > Folder > Assets folder. Keep "main" in "Target source set" and click "Finish". 
 
-This creates the folder app/src/main/assets where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
+This creates the folder __app/src/main/assets__ where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
 In this example, we only use __brython.js__ and __index.html__ holds a basic "Hello" application : 
 
