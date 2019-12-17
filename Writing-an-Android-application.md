@@ -134,7 +134,7 @@ adding a new `<style>` tag :
 
 ## 3. Write the Brython application
 
-In the panel at the left of the Android studio window, right-click on the "app" directory and click on New > Folder > Assets folder. Keep "main" in "Target source set" and click "Finish". 
+In the panel at the left of the Android studio window, right-click on the "app" directory and click on _New > Folder > Assets folder_. Keep "main" in "Target source set" and click "Finish". 
 
 This creates the folder __app/src/main/assets__ where we will store the Brython application. It includes at least __index.html__ (the page loaded by the Android app) and __brython.js__, plus __brython_stdlib.js__ if the application uses modules from the standard distribution and all the additional files (css, images, javascript...) needed by the application.
 
