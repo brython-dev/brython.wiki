@@ -76,7 +76,7 @@ public class MainActivity extends Activity {
         webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
 
         // WebView entry point
-        mWebView.loadUrl("file:///android_asset/hello.html");
+        mWebView.loadUrl("file:///android_asset/index.html");
     }
 
 }
