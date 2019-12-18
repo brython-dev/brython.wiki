@@ -13,8 +13,6 @@ For the Form factor : select Phone and Tablet, and the minimum SDK required (API
 
 In "Add an Activity to Mobile" select "Empty activity".
 
-In "Customize the Activity" keep the default names and click "Finish".
-
 Android Studio starts building the project and presents a window like this one : 
 
 ![](http://brython.info/android/images/snapshot1.png)
