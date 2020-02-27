@@ -32,7 +32,7 @@ Edit the file __activity_main.xml__ and replace its content by
     android:id="@+id/container"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
     tools:ignore="MergeRootFrame">
 
     <WebView
