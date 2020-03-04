@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* https://www.freecodecamp.org/news/want-to-learn-python-heres-our-free-4-hour-interactive-course/ A 4-hour, free, interactive Python course on the Scrimba platform, by Olof Paulson (March 2020)
+
 * https://www.youtube.com/watch?v=0SlsCa1k2R4 Gravity Cube, a pacman-like game by Aidan Lesh
 
 * https://pythonspot.com/create-a-chrome-plugin-with-python/ Create a chrome app using brython.
