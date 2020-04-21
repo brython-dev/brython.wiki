@@ -1,3 +1,5 @@
+* [Python In The Browser | Brython Crash Course, by Brad Traversy, April 2020](https://youtu.be/VJj-H4we71g)
+
 * [Front-end com python? Conheça o Brython, by Eduardo Mendes, April 2020](https://www.youtube.com/watch?v=HKSUPdcK7OU) [VIDEO]
 
 * [Brython aneb použití jazyka Python ve skriptech přímo v prohlížeči, by Pavel Tišnovský, October 2019](https://www.root.cz/clanky/brython-aneb-pouziti-jazyka-python-ve-skriptech-primo-v-prohlizeci)
