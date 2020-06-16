@@ -75,5 +75,6 @@ In this example, we only use brython.js and index.html holds a basic "Hello" app
 </html>
 ```
 
-## Test project you can find by the following link:
+## Test project you can find by the following link
+You can download the test project by the following link from GitHub:
 [BrythonMobile Test Project](https://github.com/redradist/BrythonMobile)
