@@ -6,7 +6,7 @@ The first step is to install the latest version of [Visual Studio](https://visua
 
 ## 2. Main View of Application
 
-`Xamarin.Forms` is cross-platform framework that allow to write once and run everywhere UI Application (on most of the platforms ;))
+`Xamarin.Forms` is cross-platform framework written in C# that allow to write once and run everywhere UI Application ( on most of the platforms ;) )
 
 The Main Page of entire application is set in `App.cs` of `BrythonMobile` project
 ```csharp
