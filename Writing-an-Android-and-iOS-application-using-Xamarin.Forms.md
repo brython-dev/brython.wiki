@@ -1,10 +1,10 @@
 With `Brython` you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android and iOS applications : this page explains how to do it, taking the example of a basic "Hello world" application using Xamarin.Forms
 
-1. Installation Xamarin.Forms and development envoriment
+# 1. Installation Xamarin.Forms and development envoriment
 
 The first step is to install the latest version of [Visual Studio](https://visualstudio.microsoft.com/) (https://docs.microsoft.com/en-us/xamarin/get-started/installation/?pivots=windows) and if you prefer as me JetBrain IDE-s then install [Rider](https://www.jetbrains.com/rider/)
 
-2. Main View of Application
+# 2. Main View of Application
 
 `Xamarin.Forms` is cross-platform framework that allow to write once and run everywhere UI Application (on most of the platforms ;))
 
@@ -45,7 +45,7 @@ namespace BrythonMobile
 }
 ```
 
-3. Write the Brython application
+# 3. Write the Brython application
 
 In this example, we only use brython.js and index.html holds a basic "Hello" application:
 ```html
