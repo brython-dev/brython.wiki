@@ -11,6 +11,7 @@ Featured links :
 * [Brython videos and talks](Brython-videos-and-talks)
 * [Share your Brython snippet](Share-your-Brython-snippet)
 * [Writing an Android Application](Writing-an-Android-application)
+* [Writing an Android and iOS application using Xamarin.Forms](Writing-an-Android-and-iOS-application-using-Xamarin.Forms)
 * [Packages for Brython](Packages)
 
 Related projects :
