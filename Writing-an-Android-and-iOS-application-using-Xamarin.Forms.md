@@ -1,6 +1,6 @@
 With `Brython` you can write applications in Python that run in modern browsers, including most of smartphones browsers. But you can also write native Android and iOS applications : this page explains how to do it, taking the example of a basic "Hello world" application using Xamarin.Forms
 
-## 1. Installation Xamarin.Forms and development envoriment
+## 1. Installation Xamarin.Forms and development environment
 
 The first step is to install the latest version of [Visual Studio](https://visualstudio.microsoft.com/) (https://docs.microsoft.com/en-us/xamarin/get-started/installation/?pivots=windows) and if you prefer as me JetBrain IDE-s then install [Rider](https://www.jetbrains.com/rider/)
 
