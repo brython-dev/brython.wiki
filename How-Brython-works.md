@@ -299,7 +299,7 @@ print(datetime.datetime.now())
 ```
 using indexedDB at runtime to get the datetime module is not possible, because the code that follows the import statement is not in a callback function that could be called when the indexedDB asynchronous request completes.
 
-The solution is to scan the script at translation time. For each import statement in the source code, the name of the module to import is stored in a list. When the translation is finished, the Brython engine enters an execution loop (defined in function `loop()` in __py2js.js__) that uses a tasks stack. The possible tasks are:
+The solution is to scan the script at translation time. For each import statement in the source code, the name of the module to import is stored in a list. When the translation is finished, the Brython engine enters an execution loop (defined in function `loop()` in __loaders.js__) that uses a tasks stack. The possible tasks are:
 
 - call function `inImported()` that checks if the module is already in the imported modules. If so, the control returns to `loop()`
 - if not, add a task to the stack : a call to function `idb_get()` that makes a request to the indexedDB database to see if the Javascript version of the Python module is already stored ; when the task is added, control returns to `loop()`
