@@ -1,3 +1,5 @@
+* [Python en el Navegador, by Esimio Impune, July 2020](https://youtu.be/wyxZZw2cHbE) [VIDEO]
+
 * [Python In The Browser | Brython Crash Course, by Brad Traversy, April 2020](https://youtu.be/VJj-H4we71g) [VIDEO]
 
 * [Front-end com python? Conheça o Brython, by Eduardo Mendes, April 2020](https://www.youtube.com/watch?v=HKSUPdcK7OU) [VIDEO]
