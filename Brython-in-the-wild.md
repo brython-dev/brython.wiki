@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* [My experience building a Snake game with Brython, by Yakko Majuri, July 2020](https://medium.com/@yakko.majuri/sick-of-javascript-just-use-browser-python-4b9679efe08b)
+
 * https://www.freecodecamp.org/news/want-to-learn-python-heres-our-free-4-hour-interactive-course/ A 4-hour, free, interactive Python course on the Scrimba platform, by Olof Paulson (March 2020)
 
 * https://www.youtube.com/watch?v=0SlsCa1k2R4 Gravity Cube, a pacman-like game by Aidan Lesh
