@@ -1,3 +1,5 @@
+* [Haz una app con Brython | Brython en el smartphone, by Esimio Impune, November 2020](https://www.youtube.com/watch?v=QjhQui6UVjs) [VIDEO]
+
 * [Python no front-end com Brython, by Eduardo Mendes, July 2020](https://youtu.be/S5tBIbOevgw) [VIDEO]
 
 * [Python en el Navegador, by Esimio Impune, April 2020](https://youtu.be/wyxZZw2cHbE) [VIDEO]
