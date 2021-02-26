@@ -65,7 +65,7 @@ Note that _the order is important_, since some of the scripts at the end of the 
 
 The Brython test program can then be inserted in __`test.html`__; each time the developer changes one of the core scripts, the effect can be seen immediately by reloading the page, instead of generating __`brython.js`__.
 
-If the developer want to modify a module in the standard library, then __`brython_stdlib.js`__ _should not_ be loaded in the test page, because modifications of programs in the stdlib would not be reflected when reloading the page.
+If the developer is modifying a module in the standard library, then __`brython_stdlib.js`__ _should not_ be loaded in the test page, because modifications of programs in the stdlib would not be reflected when reloading the page.
 
 ## Built-in test suite
 
