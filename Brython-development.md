@@ -1,5 +1,3 @@
-# Brython development tips
-
 This page provides information for those who would like to modify the core Brython scripts or Python/Javascript modules in Brython standard library.
 
 The scripts used in Brython programs are located in folder __`/www/src`__.
