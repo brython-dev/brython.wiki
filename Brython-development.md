@@ -6,7 +6,7 @@ At the root of this folder we find two categories of scripts : core scripts and 
 
 ## Core scripts
 
-They are the Javascript programs in directory __`/www/src`__ of the repository. They are described in the section [How Brython works]. Developers should only edit these scripts.
+They are the Javascript programs in directory __`/www/src`__ of the repository. They are described in the section [How Brython works](How-Brython-works). Developers should only edit these scripts.
 
 
 ## Generated files
