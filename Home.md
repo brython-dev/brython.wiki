@@ -6,7 +6,8 @@ The [Brython site](http://www.brython.info) provides documentation and online wo
 
 Featured links :
 
-* [How Brython works](How-Brython-works) Information for developers
+* [How Brython works](How-Brython-works) Information on how Brython works
+* [Brython development](Brython-development) Tips for Brython developers 
 * [Brython in the wild](Brython-in-the-wild) Some examples showing the use of Brython
 * [Brython videos and talks](Brython-videos-and-talks)
 * [Share your Brython snippet](Share-your-Brython-snippet)
