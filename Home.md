@@ -10,6 +10,7 @@ Featured links :
 * [Brython development](Brython-development) Tips for Brython developers 
 * [Brython in the wild](Brython-in-the-wild) Some examples showing the use of Brython
 * [Brython videos and talks](Brython-videos-and-talks)
+* [Brython Articles](Brython-Articles) 
 * [Share your Brython snippet](Share-your-Brython-snippet)
 * [Writing an Android Application](Writing-an-Android-application)
 * [Writing an Android and iOS application using Xamarin.Forms](Writing-an-Android-and-iOS-application-using-Xamarin.Forms)
