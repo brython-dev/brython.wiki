@@ -33,6 +33,7 @@ To test the modifications, the most convenient is to create a test page (eg __`t
 ```xml
 <script type="text/javascript" src="/src/brython_builtins.js"></script>
 <script type="text/javascript" src="/src/version_info.js"></script>
+<script type="text/javascript" src="/src/python_tokenizer.js"></script>
 <script type="text/javascript" src="/src/py2js.js"></script>
 <script type="text/javascript" src="/src/loaders.js"></script>
 <script type="text/javascript" src="/src/py_object.js"></script>
