@@ -1,5 +1,7 @@
 A list of apps powered by Brython:
 
+* [Crear aplicaciones para Android utilizando el Framework Cordova y Brython](https://tecnobillo.com/sections/python-en-android/cordova-brython/cordova-brython.html), by technobillo, August 2021
+
 * [My experience building a Snake game with Brython, by Yakko Majuri, July 2020](https://medium.com/@yakko.majuri/sick-of-javascript-just-use-browser-python-4b9679efe08b)
 
 * https://www.freecodecamp.org/news/want-to-learn-python-heres-our-free-4-hour-interactive-course/ A 4-hour, free, interactive Python course on the Scrimba platform, by Olof Paulson (March 2020)
