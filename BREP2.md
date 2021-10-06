@@ -1,18 +1,18 @@
 # Magic method allowing custom objects to use brythonic <= and + operators #
 
-###Suggestion###
+### Suggestion
 A magic dunder method providing a DOMNode view of the object (e.g. object.\_\_as\_node\_\_() -> DOMNode) allowing objects to be used by the <= and + operators as DOMNodes.
 
 This could be \_\_as\_node\_\_ or any other acceptable method name.
 
-###Background###
+### Background
 The brythonic child (<=) and sibling (+) operators are used to easily construct DOM trees.
 * [Reasoning in the FAQ](http://brython.info/doc/en/static_index.html?page=faq)
 * [Demonstration in documentation](http://brython.info/doc/en/static_index.html?page=create)
 
 A [discussion concerning this feature is on the google group](https://groups.google.com/forum/#!topic/brython/WVDJdyZD8Vc)
 
-###Reasoning###
+### Reasoning
 This suggestion improves brython in the following ways:
 
 1. Fixes clumsy syntax (e.g. Object.attach(DOMNode)) which <= was meant to avoid in brython
