@@ -3,7 +3,7 @@ Translation from Python to Javascript
 
 A typical Brython-powered HTML page looks like this :
 
-```
+```html
 <html>
 
 <head>
@@ -100,20 +100,22 @@ Javascript object that holds the class attributes and methods.
 
 A minimal implementation of a class is done by such code : 
 
-    $B.make_class = function(name, factory){
-        // Builds a basic class object
+```javascript
+$B.make_class = function(name, factory){
+    // Builds a basic class object
     
-        var A = {
-            __class__: _b_.type,
-            __mro__: [object],
-            __name__: name,
-            $is_class: true
-        }
-    
-        A.$factory = factory
-    
-        return A
+    var A = {
+        __class__: _b_.type,
+        __mro__: [object],
+        __name__: name,
+        $is_class: true
     }
+    
+    A.$factory = factory
+    
+    return A
+}
+```
 
 _factory_ is the function that creates instances of the class. The instances
 have an attribute `__class__` set to the class object.
