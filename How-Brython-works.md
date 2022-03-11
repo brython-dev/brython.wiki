@@ -165,16 +165,16 @@ f.apply(null, [1].concat(list(t)).concat([{$nat: "kw", kw:[{x: 2}, d]}))
 Python function definitions are translated to a Javascript function definition that takes no significant parameters ; the arguments values are set at the beginning of the function body, using the object `argument` and the function `$B.args` defined in __py_utils.js__. This function takes the following parameters, initialised from the Python function parameters :
 
 ```javascript
-$B.args = function($fname, argcount, slots, var_names, $args, $dobj,
-    extra_pos_args, extra_kw_args)
+$B.args = function(fname, argcount, slots, var_names, args, dobj,
+                   extra_pos_args, extra_kw_args)
 ```
 
-- `$fname` is the function name
+- `fname` is the function name
 - `argcount` is the number of named parameters expected by the function, not counting the holders for extra positional or keyword arguments
 - `slots` is a Javascript object indexed by the expected named parameters, with value set to "null"
 - `var_names` is a list of expected named parameters. It is the equivalent of `Object.keys(slots)`, but for performance reasons the list is explicitely created in the function body, instead of being created at each function call
-- `$args` is the iterable holding the arguments passed to the function, generally set to the Javascript built-in `arguments`
-- `$dobj` is a Javascript dictionary for the named arguments that take default values ; set to `{}` if no default value is specified
+- `args` is the iterable holding the arguments passed to the function, generally set to the Javascript built-in `arguments`
+- `dobj` is a Javascript object for the named arguments that take default values ; set to `{}` if no default value is specified
 - `extra_pos_args` is the name of the holder for extra positional arguments, or `null`
 - `extra_kw_args` is the name of the holder for extra keyword arguments, or `null`
 
@@ -190,7 +190,7 @@ for `def f(x, y=1):`
 
 ```javascript
 var $ns = $B.args("f", 2, {x:null: y:null}, ['x', 'y'], arguments,
-    {y: 1}, null, null)
+                  {y: 1}, null, null)
 ```
 
 for `def f(x, *t)`:
@@ -203,7 +203,7 @@ for `def f(x, y=1, *t, **d)`:
 
 ```javascript
 var $ns = $B.args("f", 2, {x:null, y:null}, ['x', 'y'], arguments,
-    {y: 1}, "t", "d")
+                  {y: 1}, "t", "d")
 ```
 
 `$B.args` checks the arguments passed to the function and raises
@@ -226,8 +226,7 @@ is generally possible to know in which block a name is bound. It is translated
 as the attribute of the same name of the block names object.
 
 When the name is _referenced_ (eg `print(x)`) and not _bound_ (eg `x = 1`), the translation
-is actually a call to a function : `check_def('a', X['a'])` where `X` is the block names
-object. `check_def(name, obj)` is a function that checks if `obj` is undefined, and
+is actually a call to a function that checks if the object referenced by the name is undefined, and
 if so, throws a `NameError` or `UnboundLocalError` for the name. This is done
 because if a name is bound somewhere in a block, it may not have yet been bound
 when it is referenced, for instance in examples like :
@@ -266,7 +265,6 @@ an indented level. For instance in this case :
 x = 0
 print(x)
 ```
-
 
 The only case when the block can't be determined is when the program imports
 names by `from some_module import *`. In this case :
