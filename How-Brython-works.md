@@ -67,11 +67,17 @@ These tasks are performed by the following functions:
   on the root node
 - the script __`symtable.js`__, adapted from CPython
   [symtable.c](https://github.com/python/cpython/blob/main/Python/symtable.c),
-  analyse the AST tree. It detects some syntax errors, and build a tree of
+  analyses the AST tree. It detects some syntax errors, and builds a tree of
   lexical scopes (modules, classes, functions), each with a set of symbols.
   Cf. [symtable](https://docs.python.org/3/library/symtable.html)
 - the AST and the symbol table are passed to function `js_from_root()` in
   __`ast_to_js.js`__, which is in charge of generating the Javascript code
+- at this stage, `_run_script()` put the task "execute the Python script with
+  its Javascript translation" on top of the tasks list and calls function
+  `loop()` in __`loaders.js`__
+- this function executes the script by calling `new Function(script.js)`
+- if an exception is raised during execution, it is managed by function
+  `handle_error()` in __`py_exceptions.js`__
 
 Builtin objects
 ---------------
@@ -397,3 +403,4 @@ def loop():
     else:
         func(*args)
 ```
+
