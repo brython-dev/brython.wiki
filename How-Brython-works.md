@@ -72,7 +72,7 @@ These tasks are performed by the following functions:
   Cf. [symtable](https://docs.python.org/3/library/symtable.html)
 - the AST and the symbol table are passed to function `js_from_root()` in
   __`ast_to_js.js`__, which is in charge of generating the Javascript code
-- at this stage, `_run_script()` put the task "execute the Python script with
+- at this stage, `_run_script()` puts the task "execute the Python script with
   its Javascript translation" on top of the tasks list and calls function
   `loop()` in __`loaders.js`__
 - this function executes the script by calling `new Function(script.js)`
