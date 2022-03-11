@@ -48,7 +48,7 @@ These tasks are performed by the following functions:
   function `loop()` in __`loaders.js`__
 - the main tasks are to run the scripts; this is done by function
   `_run_script()` in __`py2js.js`__
-- the translation to Javascript if done by function `py2js()` in
+- the translation to Javascript is managed by function `py2js()` in
   __`py2js.js`__. This function creates a root node for the syntax tree
   then calls function `dispatch_tokens(root)`
 - the source code is split in tokens by function `tokenize()` in
