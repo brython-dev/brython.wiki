@@ -42,13 +42,6 @@ get the content of the file at the specified url, and its source is converted
 and executed as above. Note that this is possible only if the page is loaded
 from a web server (protocol http), _not_ with the File/Open browser menu.
 
-The translation to Javascript takes the following steps:
-- a tokenizer (in __`python_tokenizer.js`__) reads the tokens in the source
-  code and passes them to an automat (`dispatch_tokens()` in __`py2js.js`__)
-  that builds the AST (Abstract Syntax Tree) for the code, or raises
-  `SyntaxError` or `IndentationError`.
-- the tree supports a method `to_js()` that returns the Javascript code.
-
 These tasks are performed by the following functions:
 - function `brython()` in __`py2js.js`__ gets the source code of Python
   scripts and builds a list of tasks to execute. This list is managed by
