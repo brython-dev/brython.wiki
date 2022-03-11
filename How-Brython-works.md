@@ -93,7 +93,8 @@ Implementation of Python objects
 
 #### Objects implemented as native Javascript objects
 
-Python strings are implemented as Javascript strings.
+Python strings are implemented as Javascript strings, except those that have
+special characters such as 🐑, which are implemented with a custom class.
 
 Python lists and tuples are implemented as Javascript arrays.
 
