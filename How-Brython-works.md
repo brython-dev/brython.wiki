@@ -49,8 +49,8 @@ These tasks are performed by the following functions:
 - the main tasks are to run the scripts; this is done by function
   `_run_script()` in __`py2js.js`__
 - the translation to Javascript is managed by function `py2js()` in
-  __`py2js.js`__. This function creates a root node for the syntax tree
-  then calls function `dispatch_tokens(root)`
+  __`py2js.js`__. This function starts by creating a root node for the syntax
+  tree, then calls function `dispatch_tokens(root)`
 - the source code is split in tokens by function `tokenize()` in
   __`python_tokenizer.js`__. These tokens are described in standard
   [Python documentation](https://docs.python.org/3/reference/lexical_analysis.html)
@@ -60,7 +60,7 @@ These tasks are performed by the following functions:
   the appropriate error
 - the tree built by `dispatch_tokens()` is made of nodes (instances of class
   `$Node` in __`py2js.js`__), one per statement in the source code. Nodes are
-  made of instances of "context classes"; for instance if the statement if a
+  made of instances of "context classes"; for instance if the statement is a
   "for" loop, the node contains an instance of class `$ForExpr`
 - once the tree is created, it is transformed into a Python-compliant
   [AST](https://docs.python.org/3/library/ast.html) by calling method `.ast()`
