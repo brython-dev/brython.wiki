@@ -70,3 +70,5 @@ A list of apps powered by Brython:
   - An [introductory Python course](https://github.com/HHS-IntroProgramming/Standards-and-Syllabus/wiki) using runpython.org, ggame, and Brython.
 
 * [Brython + React.js + Hiccup](https://gitea.jedi2light.moe/jedi2light/bruhlib.git) - library that allows you to create an [SPA](https://en.wikipedia.org/wiki/Single-page_application) using [React.js](https://reactjs.org/) library from Facebook and own little [Hiccup](https://github.com/weavejester/hiccup)-like engine. Written by [@jedi2light](https://jedi2light.moe).
+
+* https://github.com/estarq/i8051emu (Intel 8051 microcontroller emulator made with Brython and React)
