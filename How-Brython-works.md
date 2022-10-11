@@ -100,9 +100,13 @@ Python lists and tuples are implemented as Javascript arrays.
 
 Python integers are implemented as Javascript numbers if they are in the range
 of Javascript "safe integers", ie [-(2^53-1), 2^53-1] ; outside of this range
-they are implemented with an internal class.
+they are implemented as objects of the form `{__class__: long_int, value: bigint}`
+where `long_int` is an internal class with the same methods as `int`, and
+`bigint` is a Javascript [Big Integer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt).
 
-Python floats are implemented as instances of the Javascript `Number` class.
+Python floats are implemented as objects of the form `{__class__: float, value: num}`
+where `float` is a class with all the float methods, and `num` is the Javascript
+number for the float.
 
 #### Other types
 
