@@ -70,6 +70,10 @@ public class MainActivity extends Activity {
 
         // Enable Javascript
         webSettings.setJavaScriptEnabled(true);
+
+        // If you need local storage uncomment the following line
+        // webSettings.setDomStorageEnabled(true);
+
         mWebView.setWebChromeClient(new WebChromeClient());
         webSettings.setJavaScriptCanOpenWindowsAutomatically(true);
 
