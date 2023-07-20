@@ -14,6 +14,8 @@ A list of apps powered by Brython:
 
 * https://academy.cs.cmu.edu/ Carnegie Mellon University using Brython
 
+* https://github.com/CharlesWLudwig/brython_demo "Random Cat Fact Generator"
+
 * - http://codepen.io/juancarlospaco/pen/gFweq/right Brython Loves Python, ASCII-Art 
   - http://codepen.io/juancarlospaco/pen/zGJam/right?editors=101 CIDR IP Address Calculator
   - http://codepen.io/juancarlospaco/pen/bDnwg/top?editors=100 Brython Giant A, ASCII-Art
