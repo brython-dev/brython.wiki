@@ -1,6 +1,6 @@
 A list of apps powered by Brython:
 
-* [LiveCodes, a Python playground using Brython, by Hatem Hosny](https://livecodes.io/?template=python)
+* [LiveCodes, a Python playground using Brython](https://livecodes.io/?template=python), by Hatem Hosny, August 2023
 
 * [Crear aplicaciones para Android utilizando el Framework Cordova y Brython](https://tecnobillo.com/sections/python-en-android/cordova-brython/cordova-brython.html), by technobillo, August 2021
 
