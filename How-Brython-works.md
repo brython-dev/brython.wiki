@@ -10,7 +10,7 @@ A typical Brython-powered HTML page looks like this :
 <script src="/path/to/brython.js"></script>
 </head>
 
-<body onload="brython()">
+<body>
 <script type="text/python">
 ...
 </script>
@@ -31,10 +31,10 @@ __brython.js__ exposes 2 names in the global Javascript namespace : `brython`
 (the function called on page load) and `__BRYTHON__`, an object that holds all
 internal objects needed to run Python scripts.
 
-The function `brython()` inspects all the scripts in the page ; for those that
-have the type `text/python`, it reads the Python source code, translates it to
-Javascript, and runs this script by a Javascript `eval()` or
-`new Function(func_name, source)(module)` (second form to avoid memory leaks
+Once the page is loaded, the function `brython()` inspects all the scripts in 
+the page ; for those that have the type `text/python`, it reads the Python source
+code, translates it to Javascript, and runs this script by a Javascript `eval()` 
+or `new Function(func_name, source)(module)` (second form to avoid memory leaks
 on some browsers).
 
 If the `<script>` tag has an attribute `src`, an Ajax call is performed to
@@ -61,7 +61,7 @@ These tasks are performed by the following functions:
 - the tree built by `dispatch_tokens()` is made of nodes (instances of class
   `$Node` in __`py2js.js`__), one per statement in the source code. Nodes are
   made of instances of "context classes"; for instance if the statement is a
-  "for" loop, the node contains an instance of class `$ForExpr`
+  "for" loop, the node contains an instance of class `ForExpr`
 - once the tree is created, it is transformed into a Python-compliant
   [AST](https://docs.python.org/3/library/ast.html) by calling method `.ast()`
   on the root node
