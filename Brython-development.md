@@ -67,7 +67,8 @@ To test the modifications, the most convenient is to create a test page (eg __`t
 <script type="text/javascript" src="/src/py_flags.js"></script>
 <script type="text/javascript" src="/src/builtin_modules.js"></script>
 <script type="text/javascript" src="/src/ast_to_js.js"></script>
-<script type="text/javascript" src="/src/symtable.js"></script>```
+<script type="text/javascript" src="/src/symtable.js"></script>
+```
 
 Note that _the order is important_, since some of the scripts at the end of the list use objects defined in previous scripts.
 
