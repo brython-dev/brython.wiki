@@ -32,23 +32,26 @@ To test the modifications, the most convenient is to create a test page (eg __`t
 
 ```xml
 <script type="text/javascript" src="/src/brython_builtins.js"></script>
+
+<script type="text/javascript" src="/src/py_ast_classes.js"></script>
+<script type="text/javascript" src="/src/stdlib_paths.js"></script>
+<script type="text/javascript" src="/src/unicode_data.js"></script>
 <script type="text/javascript" src="/src/version_info.js"></script>
+
 <script type="text/javascript" src="/src/python_tokenizer.js"></script>
+<script type="text/javascript" src="/src/py_ast.js"></script>
 <script type="text/javascript" src="/src/py2js.js"></script>
 <script type="text/javascript" src="/src/loaders.js"></script>
+<script type="text/javascript" src="/src/py_utils.js"></script>
 <script type="text/javascript" src="/src/py_object.js"></script>
 <script type="text/javascript" src="/src/py_type.js"></script>
-<script type="text/javascript" src="/src/py_utils.js"></script>
-<script type="text/javascript" src="/src/py_sort.js"></script>
 <script type="text/javascript" src="/src/py_builtin_functions.js"></script>
+<script type="text/javascript" src="/src/py_sort.js"></script>
 <script type="text/javascript" src="/src/py_exceptions.js"></script>
 <script type="text/javascript" src="/src/py_range_slice.js"></script>
 <script type="text/javascript" src="/src/py_bytes.js"></script>
 <script type="text/javascript" src="/src/py_set.js"></script>
-<script type="text/javascript" src="/src/js_objects.js"></script>
-<script type="text/javascript" src="/src/stdlib_paths.js"></script>
 <script type="text/javascript" src="/src/py_import.js"></script>
-<script type="text/javascript" src="/src/unicode_data.js"></script>
 <script type="text/javascript" src="/src/py_string.js"></script>
 <script type="text/javascript" src="/src/py_int.js"></script>
 <script type="text/javascript" src="/src/py_long_int.js"></script>
@@ -56,11 +59,15 @@ To test the modifications, the most convenient is to create a test page (eg __`t
 <script type="text/javascript" src="/src/py_complex.js"></script>
 <script type="text/javascript" src="/src/py_dict.js"></script>
 <script type="text/javascript" src="/src/py_list.js"></script>
+<script type="text/javascript" src="/src/js_objects.js"></script>
 <script type="text/javascript" src="/src/py_generator.js"></script>
 <script type="text/javascript" src="/src/py_dom.js"></script>
-<script type="text/javascript" src="/src/builtin_modules.js"></script>
+<script type="text/javascript" src="/src/py_pattern_matching.js"></script>
 <script type="text/javascript" src="/src/async.js"></script>
-```
+<script type="text/javascript" src="/src/py_flags.js"></script>
+<script type="text/javascript" src="/src/builtin_modules.js"></script>
+<script type="text/javascript" src="/src/ast_to_js.js"></script>
+<script type="text/javascript" src="/src/symtable.js"></script>```
 
 Note that _the order is important_, since some of the scripts at the end of the list use objects defined in previous scripts.
 
