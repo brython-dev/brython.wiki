@@ -5,7 +5,7 @@ PRs that don't follow them will be accepted anyway :-)
 
 - no whitespace at the end of lines
 
-- don't end lines with ;
+- don't end lines with ";" except in cases when it is mandatory
 
 No:
 ```javascript
