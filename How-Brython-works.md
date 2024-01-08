@@ -285,18 +285,31 @@ raise a `NameError`.
 Execution frames
 ----------------
 
-Brython handles the execution frames in a stack. Each time the program enters
-a new module or a new function (including lambdas and comprehensions),
-information about the global and local environment is placed on top of the
-stack ; when the function or module exits, the element on top of the stack
-is removed.
+Brython handles the execution frames in a linked list of frame objects. There
+is a frame object for the module level, and one for each function, class and a
+few other objects defined in Python documentation.
 
-This is done by inserting calls to the internal functions `enter_frame()` and
-`leave_frame()` in the generated Javascript code.
+The attribute `__BRYTHON__.frame_obj` is an object of the form
+`{prev, frame, count}`:
+- `prev` references the value of `__BRYTHON__.frame_obj` at the closest upper
+  level
+- `frame` is the frame object for the current module / class / function (a
+  list with information about the global and local environment)
+- `count` is the depth of the frame (incremented by 1 each time a frame is
+  entered)
 
-The stack is used for instance by built-in functions `globals()` and
-`locals()`, and to build the traceback information in case an exception is
-raised.
+`__BRYTHON__.frame_obj` is used notably
+- for built-in functions `globals()` and `locals()`
+- for `exec()` and `eval()` if no explicit global or local namespace are
+  provided
+- to raise a `RecursionError` when the depth of the frame exceeds a 
+  threshold
+- to generate the traceback in case of exceptions
+- for functions such as `sys._getframe()`
+
+`__BRYTHON__.frame_obj` is managed by inserting calls to the internal 
+functions `enter_frame()` and `leave_frame()` in the generated Javascript 
+code.
 
 indexedDB cache for standard library modules
 --------------------------------------------
