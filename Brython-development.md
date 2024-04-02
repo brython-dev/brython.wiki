@@ -31,43 +31,54 @@ When a developer wants to modify something in Brython, to fix a bug, improve an 
 To test the modifications, the most convenient is to create a test page (eg __`test.html`__ in folder /www/tests) and, instead of loading __`brython.js`__, load all the core scripts. The list of files can be found in __`/scripts/make_dist.py`__. At time of writing, this means that the section `<head>` of __`test.html`__ should start with
 
 ```xml
-<script type="text/javascript" src="/src/brython_builtins.js"></script>
+<script src="/src/brython_builtins.js"></script>
 
-<script type="text/javascript" src="/src/py_ast_classes.js"></script>
-<script type="text/javascript" src="/src/stdlib_paths.js"></script>
-<script type="text/javascript" src="/src/unicode_data.js"></script>
-<script type="text/javascript" src="/src/version_info.js"></script>
+<script src="/src/py_ast_classes.js"></script>
+<script src="/src/stdlib_paths.js"></script>
+<script src="/src/unicode_data.js"></script>
+<script src="/src/version_info.js"></script>
 
-<script type="text/javascript" src="/src/python_tokenizer.js"></script>
-<script type="text/javascript" src="/src/py_ast.js"></script>
-<script type="text/javascript" src="/src/py2js.js"></script>
-<script type="text/javascript" src="/src/loaders.js"></script>
-<script type="text/javascript" src="/src/py_utils.js"></script>
-<script type="text/javascript" src="/src/py_object.js"></script>
-<script type="text/javascript" src="/src/py_type.js"></script>
-<script type="text/javascript" src="/src/py_builtin_functions.js"></script>
-<script type="text/javascript" src="/src/py_sort.js"></script>
-<script type="text/javascript" src="/src/py_exceptions.js"></script>
-<script type="text/javascript" src="/src/py_range_slice.js"></script>
-<script type="text/javascript" src="/src/py_bytes.js"></script>
-<script type="text/javascript" src="/src/py_set.js"></script>
-<script type="text/javascript" src="/src/py_import.js"></script>
-<script type="text/javascript" src="/src/py_string.js"></script>
-<script type="text/javascript" src="/src/py_int.js"></script>
-<script type="text/javascript" src="/src/py_long_int.js"></script>
-<script type="text/javascript" src="/src/py_float.js"></script>
-<script type="text/javascript" src="/src/py_complex.js"></script>
-<script type="text/javascript" src="/src/py_dict.js"></script>
-<script type="text/javascript" src="/src/py_list.js"></script>
-<script type="text/javascript" src="/src/js_objects.js"></script>
-<script type="text/javascript" src="/src/py_generator.js"></script>
-<script type="text/javascript" src="/src/py_dom.js"></script>
-<script type="text/javascript" src="/src/py_pattern_matching.js"></script>
-<script type="text/javascript" src="/src/async.js"></script>
-<script type="text/javascript" src="/src/py_flags.js"></script>
-<script type="text/javascript" src="/src/builtin_modules.js"></script>
-<script type="text/javascript" src="/src/ast_to_js.js"></script>
-<script type="text/javascript" src="/src/symtable.js"></script>
+<script src="/src/py_tokens.js"></script>
+<script src="/src/python_tokenizer.js"></script>
+<script src="/src/py_ast.js"></script>
+<script src="/src/py2js.js"></script>
+<script src="/src/loaders.js"></script>
+<script src="/src/py_utils.js"></script>
+<script src="/src/py_object.js"></script>
+<script src="/src/py_type.js"></script>
+<script src="/src/py_builtin_functions.js"></script>
+<script src="/src/py_sort.js"></script>
+<script src="/src/py_exceptions.js"></script>
+<script src="/src/py_range_slice.js"></script>
+<script src="/src/py_bytes.js"></script>
+<script src="/src/py_set.js"></script>
+<script src="/src/py_import.js"></script>
+<script src="/src/py_string.js"></script>
+<script src="/src/py_int.js"></script>
+<script src="/src/py_long_int.js"></script>
+<script src="/src/py_float.js"></script>
+<script src="/src/py_complex.js"></script>
+<script src="/src/py_dict.js"></script>
+<script src="/src/py_list.js"></script>
+<script src="/src/js_objects.js"></script>
+<script src="/src/py_generator.js"></script>
+<script src="/src/py_dom.js"></script>
+<script src="/src/py_pattern_matching.js"></script>
+<script src="/src/async.js"></script>
+<script src="/src/py_flags.js"></script>
+<script src="/src/builtin_modules.js"></script>
+<script src="/src/ast_to_js.js"></script>
+<script src="/src/symtable.js"></script>
+
+<!-- scripts for PEG parser -->
+<script src="/src/action_helpers_generated_version.js"></script>
+<script src="/src/string_parser.js"></script>
+<script src="/src/number_parser.js"></script>
+<script src="/src/python_parser_peg_version.js"></script>
+<script src="/src/pegen.js"></script>
+<script src="/src/gen_parse.js"></script>
+
+<script src="/src/brython_ready.js"></script>
 ```
 
 Note that _the order is important_, since some of the scripts at the end of the list use objects defined in previous scripts.
