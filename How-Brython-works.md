@@ -154,7 +154,7 @@ f(1, *t, x=2, **d)
 is translated to
 
 ```javascript
-f.apply(null, [1].concat(list(t)).concat([{$nat: "kw", kw:[{x: 2}, d]}))
+f.apply(null, [1].concat(list(t)).concat([{$kw:[{x: 2}, d]}]))
 ```
 
 Python function definitions are translated to a Javascript function definition that takes no significant parameters ; the arguments values are set at the beginning of the function body, using the object `argument` and the function `$B.args` defined in __py_utils.js__. This function takes the following parameters, initialised from the Python function parameters :
