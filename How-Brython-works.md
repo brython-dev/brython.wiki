@@ -33,9 +33,8 @@ internal objects needed to run Python scripts.
 
 Once the page is loaded, the function `brython()` inspects all the scripts in 
 the page ; for those that have the type `text/python`, it reads the Python source
-code, translates it to Javascript, and runs this script by a Javascript `eval()` 
-or `new Function(func_name, source)(module)` (second form to avoid memory leaks
-on some browsers).
+code, translates it to Javascript, and runs this script by a Javascript call
+`new Function(func_name, source)(module)`.
 
 If the `<script>` tag has an attribute `src`, an Ajax call is performed to
 get the content of the file at the specified url, and its source is converted
@@ -283,7 +282,7 @@ few other objects defined in Python documentation.
 The attribute `__BRYTHON__.frame_obj` is an object of the form
 `{prev, frame, count}`:
 - `prev` references the value of `__BRYTHON__.frame_obj` at the closest upper
-  level
+  level. Set to `null` if we are at topmost module level
 - `frame` is the frame object for the current module / class / function (a
   list with information about the global and local environment)
 - `count` is the depth of the frame (incremented by 1 each time a frame is
@@ -293,8 +292,7 @@ The attribute `__BRYTHON__.frame_obj` is an object of the form
 - for built-in functions `globals()` and `locals()`
 - for `exec()` and `eval()` if no explicit global or local namespace are
   provided
-- to raise a `RecursionError` when the depth of the frame exceeds a 
-  threshold
+- to raise a `RecursionError` when the depth of the frame exceeds a threshold
 - to generate the traceback in case of exceptions
 - for functions such as `sys._getframe()`
 
@@ -411,3 +409,64 @@ def loop():
         func(*args)
 ```
 
+Detailed error locations
+------------------------
+Since [PEP657](https://peps.python.org/pep-0657/) Python reports errors with precise location indications.
+
+For instance, this code
+```python
+def f():
+    1 / 0
+f()
+```
+reports the `ZeroDivisionError` with a trace like:
+```
+Traceback (most recent call last):
+  File "D:\brython\20221025\www\tests\temp_TedPy.py", line 4, in <module>
+    f()
+    ~^^
+  File "D:\brython\20221025\www\tests\temp_TedPy.py", line 2, in f
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+```
+
+CPython uses internal tables of positions (`lineno, end_lineno, col_offset, end_col_offset`)
+indexed by the position of bytecode instructions. When an exception is raised, for each frame
+in the execution stack, the program uses the positions table to get the line / column information
+and builds the trace using this information.
+
+Brython implements this feature by generating a table of positions for a number
+of operations:
+- binary operations (instances of `ast.BinOp`, implemented in `**py_utils.js**` / `$B.rich_op`)
+- subscriptions (instances of `ast.Subscript`, implemented in `**py_utils.js**` / `$B.$getitem`)
+- calls (instances of `ast.Call`, in `**py_utils.js**` / `$B.call`)
+- attribute resolution (implemented in `**py_utils.js**` / `$B.getattr_pep657`)
+- unpacking, eg `[a, b] = [4]`, implemented in `**py_utils.js**` / `$B.unpacker`)
+
+For all these operations inside a frame, Brython builds a Javascript list `frame.positions`,
+made of lists `[lineno, end_lineno, col_offset, end_col_offset]`. For the code sample above:
+```javascript
+frame.positions = [[2,2,2,7]]
+```
+
+An instruction number is passed to the functions in `**py_utils.js**`; for instance, a
+binary operation is translated to
+```javascript
+$B.rich_op(method, left, right, inum)
+```
+where `inum` is an integer based on the rank of the call `f()` in the Python code block. 
+For the code above (binary operation `1 / 0`):
+
+```javascript
+$B.rich_op('__truediv__', 1, 0, 1)
+```
+
+If the call raises an exception, it is caught inside `$B.rich_op()` and the attribute
+`inum` is set to the execution frame. The traceback object built for the exception
+uses this attribute to set the attribute `tb_lasti`.
+
+In the `**traceback**` module, and in the internal exception handling code in 
+`**py_exceptions.js**`, for each traceback object, code positions are available as
+`tb.tb_frame.f_code.co_positions()` and the instruction number as `tb.tb_lasti`,
+making it possible to generate the nicely formatted error traces.
