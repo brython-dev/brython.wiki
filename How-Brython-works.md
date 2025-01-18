@@ -438,19 +438,20 @@ and builds the trace using this information.
 
 Brython implements this feature by generating a table of positions for a number
 of operations:
-- binary operations (instances of `ast.BinOp`, implemented in `**py_utils.js**` / `$B.rich_op`)
-- subscriptions (instances of `ast.Subscript`, implemented in `**py_utils.js**` / `$B.$getitem`)
-- calls (instances of `ast.Call`, in `**py_utils.js**` / `$B.call`)
-- attribute resolution (implemented in `**py_utils.js**` / `$B.getattr_pep657`)
-- unpacking, eg `[a, b] = [4]`, implemented in `**py_utils.js**` / `$B.unpacker`)
+- binary operations (instances of `ast.BinOp`, implemented in __py_utils.js__ / `$B.rich_op`)
+- subscriptions (instances of `ast.Subscript`, implemented in __py_utils.js__ / `$B.$getitem`)
+- calls (instances of `ast.Call`, in __py_utils.js__ / `$B.call`)
+- attribute resolution (implemented in __py_utils.js__ / `$B.getattr_pep657`)
+- unpacking, eg `[a, b] = [4]`, implemented in __py_utils.js__ / `$B.unpacker`)
 
 For all these operations inside a frame, Brython builds a Javascript list `frame.positions`,
-made of lists `[lineno, end_lineno, col_offset, end_col_offset]`. For the code sample above:
+made of lists `[lineno, end_lineno, col_offset, end_col_offset]`. For the code sample above,
+in the frame of function `f()`, the location of the binary operation `1 / 0` is stored as:
 ```javascript
 frame.positions = [[2,2,2,7]]
 ```
 
-An instruction number is passed to the functions in `**py_utils.js**`; for instance, a
+An instruction number is passed to the functions in __py_utils.js__; for instance, a
 binary operation is translated to
 ```javascript
 $B.rich_op(method, left, right, inum)
@@ -466,7 +467,7 @@ If the call raises an exception, it is caught inside `$B.rich_op()` and the attr
 `inum` is set to the execution frame. The traceback object built for the exception
 uses this attribute to set the attribute `tb_lasti`.
 
-In the `**traceback**` module, and in the internal exception handling code in 
-`**py_exceptions.js**`, for each traceback object, code positions are available as
+In the __traceback__ module, and in the internal exception handling code in 
+__py_exceptions.js__, for each traceback object, code positions are available as
 `tb.tb_frame.f_code.co_positions()` and the instruction number as `tb.tb_lasti`,
 making it possible to generate the nicely formatted error traces.
