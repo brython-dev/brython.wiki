@@ -4,9 +4,9 @@ NON BACKWARD COMPATIBLE CHANGES
 
 NEW TYPES IMPLEMENTATION
 
-The Brython namespace is defined in the Javascript object __BRYTHON__, abbreviated as `$B` in Brython scripts.
+The Brython namespace is defined in the Javascript object `__BRYTHON__`, abbreviated as `$B` in Brython scripts.
 
-Python built-ins are defined in the attribute __BRYTHON__.builtins, abbreviated as `_b_` in Brython scripts. For instance, the built-in type `bytearray` is stored as `_b_.bytearray`.
+Python built-ins are defined in the attribute `__BRYTHON__.builtins`, abbreviated as `_b_` in Brython scripts. For instance, the built-in type `bytearray` is stored as `_b_.bytearray`.
 
 1. Initializing built-in types
 
