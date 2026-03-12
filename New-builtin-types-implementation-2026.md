@@ -38,8 +38,8 @@ As in CPython, built-in types have attributes of different kinds:
 The features for a specific type are defined in Brython scripts. For instance, `type` is defined in py_type.js, `set` in py_set.js, etc.
 
 For a given type `cls`, the features are defined in different ways:
-- `cls.ob_type` is the type of `cls` (the result of type(cls)` in Python)
-- slots are implemented as attributes of cls: for instance slot `tp_init` is defined as `cls.tp_init`
+- `cls.ob_type` is the type of `cls` (the result of `type(cls)` in Python)
+- slots are implemented as attributes of `cls`: for instance slot `tp_init` is defined as `cls.tp_init`
 - methods, classmethods and staticmethods are defined as attributes of an object `cls.tp_funcs`, aliased as `cls_funcs` in the scripts. For instance, method `int.to_bytes()` is implemented as `int_funcs.tp_bytes()`. The list of method names is stored in the attributes `cls.tp_methods`, `cls.classmethods` and  `cls.staticmethods`
 - members are defined as a list `cls.tp_members` of 4-element lists, one for each member. For instance, the attributes `name` and `obj` of an `AttributeError` instance are defined by the list
 
@@ -50,11 +50,11 @@ _b_.AttributeError.tp_members = [
 ]
 ```
 
-- getset descriptors are implemented by 2 functions, one to get the attribute, one to set or delete it. For instance, the default values of a function are obtained by a function `__defaults_get(func)` and can be set / deleted by `__defaults___set(func, value)`. The list of getset descriptors in stored in cls.tp_getset`
+- getset descriptors are implemented by 2 functions, one to get the attribute, one to set or delete it. For instance, the default values of a function are obtained by a function `__defaults_get(func)` and can be set / deleted by `__defaults___set(func, value)`. The list of getset descriptors is stored in `cls.tp_getset`
 
 ##  4. Finalizing builtin types
 
-When all built-in types have been defined, the script finalize_builtin_types.js scans all the builtin types. It creates a dictionary for each type, and sets its keys / values.
+When all built-in types have been defined, the script `**finalize_builtin_types.js**` scans all the builtin types. It creates a dictionary for each type, and sets its keys / values.
 
 For instance, if a type has an attribute `mp_length`, it defines list.dict['__len__'] as a specific object, an instance of the internal class $B.wrapper_descriptor, which references the underlying function _b_.list.mp_length.
 
