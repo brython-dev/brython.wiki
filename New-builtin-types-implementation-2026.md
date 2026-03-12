@@ -1,14 +1,14 @@
-NON BACKWARD COMPATIBLE CHANGES
+# NON BACKWARD COMPATIBLE CHANGES
 - when using Javascript BigInt inside a Python program, adding it to an integer or a number no longer raises TypeError
 
 
-NEW TYPES IMPLEMENTATION
+# NEW TYPES IMPLEMENTATION
 
 The Brython namespace is defined in the Javascript object `__BRYTHON__`, abbreviated as `$B` in Brython scripts.
 
 Python built-ins are defined in the attribute `__BRYTHON__.builtins`, abbreviated as `_b_` in Brython scripts. For instance, the built-in type `bytearray` is stored as `_b_.bytearray`.
 
-1. Initializing built-in types
+##  1. Initializing built-in types
 
 The built-in types are all created in script init_builtin_types.js before their methods are defined in the rest of the scripts.
 
@@ -24,7 +24,7 @@ For instance, `set` is initialized as the Javascript object
 }
 ```
 
-2. Types features
+## 2. Types features
 
 As in CPython, built-in types have attributes of different kinds:
 - _slots_: the attributes defined for usual dunder methods; for instance, the slot for the dunder method `__new__` is `tp_new`. The dunder method exposed to Python programs is a wrapper around the slot. A complete list of type slots is available in the [documentation](https://docs.python.org/3/c-api/typeobj.html)
@@ -33,7 +33,7 @@ As in CPython, built-in types have attributes of different kinds:
 - _members_: for attributes that are not stored in the instance dictionary, but directly on the instance itself
 - _getset descriptors_: for the attributes of instances of the type that are computed using a function
 
-3. Type features in Brython scripts
+## 3. Type features in Brython scripts
 
 The features for a specific type are defined in Brython scripts. For instance, `type` is defined in py_type.js, `set` in py_set.js, etc.
 
@@ -52,7 +52,7 @@ _b_.AttributeError.tp_members = [
 
 - getset descriptors are implemented by 2 functions, one to get the attribute, one to set or delete it. For instance, the default values of a function are obtained by a function `__defaults_get(func)` and can be set / deleted by `__defaults___set(func, value)`. The list of getset descriptors in stored in cls.tp_getset`
 
-4. Finalizing builtin types
+##  4. Finalizing builtin types
 
 When all built-in types have been defined, the script finalize_builtin_types.js scans all the builtin types. It creates a dictionary for each type, and sets its keys / values.
 
@@ -60,6 +60,6 @@ For instance, if a type has an attribute `mp_length`, it defines list.dict['__le
 
 
 
-OTHER CHANGES
+# OTHER CHANGES
 - as before, "safe integers" (< 2 ** 53 - 1) are implemented as JS objects of type "number", but non-safe integers are implemented as JS objects of type "bigint" instead of being wrapped inside a JS object {class: $B.long_int, value: <bigint>}
 
