@@ -38,7 +38,7 @@ The features for a specific type are defined in a Brython script. For instance, 
 For a given type `cls`, the features are defined in different ways:
 - `cls.ob_type` is the type of `cls` (the result of `type(cls)` in Python)
 - slots are implemented as attributes of `cls`: for instance slot `tp_init` is defined as `cls.tp_init`
-- methods, classmethods and staticmethods are defined as attributes of an object `cls.tp_funcs`, aliased as `cls_funcs` in the scripts. For instance, method `int.to_bytes()` is implemented as `int_funcs.tp_bytes()`. The list of method names is stored in the attributes `cls.tp_methods`, `cls.classmethods` and  `cls.staticmethods`
+- methods, classmethods and staticmethods are defined as attributes of an object `cls.tp_funcs`, aliased as `cls_funcs` in the scripts. For instance, method `int.to_bytes()` is implemented as `int_funcs.to_bytes()`. The list of method names is stored in the attributes `cls.tp_methods`, `cls.classmethods` and  `cls.staticmethods`
 - members are defined as a list `cls.tp_members` of 4-element lists, one for each member. For instance, the attributes `name` and `obj` of an `AttributeError` instance are defined by the list
 
 ```javascript
