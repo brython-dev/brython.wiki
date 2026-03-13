@@ -10,7 +10,7 @@ Python built-ins are defined in the attribute `__BRYTHON__.builtins`, abbreviate
 
 ##  1. Initializing built-in types
 
-The built-in types are all created in script init_builtin_types.js before their methods are defined in the rest of the scripts.
+The built-in types are all created in script **`init_builtin_types.js`** before their methods are defined in the rest of the scripts.
 
 For instance, `set` is initialized as the Javascript object
 
@@ -35,7 +35,7 @@ As in CPython, built-in types have attributes of different kinds:
 
 ## 3. Type features in Brython scripts
 
-The features for a specific type are defined in Brython scripts. For instance, `type` is defined in py_type.js, `set` in py_set.js, etc.
+The features for a specific type are defined in Brython scripts. For instance, `type` is defined in **`py_type.js`**, `set` in **`py_set.js`**, etc.
 
 For a given type `cls`, the features are defined in different ways:
 - `cls.ob_type` is the type of `cls` (the result of `type(cls)` in Python)
@@ -61,5 +61,5 @@ For instance, if a type has an attribute `mp_length`, it defines `list.dict['__l
 
 
 # OTHER CHANGES
-- as before, "safe integers" (< 2 ** 53 - 1) are implemented as JS objects of type "number", but non-safe integers are implemented as JS objects of type "bigint" instead of being wrapped inside a JS object {class: $B.long_int, value: <bigint>}
+- as before, "safe integers" (< 2 ** 53 - 1) are implemented as JS objects of type "number", but non-safe integers are implemented as JS objects of type "bigint" instead of being wrapped inside a JS object `{class: $B.long_int, value: <bigint>}`
 
