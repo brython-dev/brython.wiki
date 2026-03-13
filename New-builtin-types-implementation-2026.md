@@ -1,4 +1,4 @@
-# NEW TYPES IMPLEMENTATION
+This page describes the implementation of Python builtin types after a complete rewriting in 2026.
 
 The Brython namespace is defined in the Javascript object `__BRYTHON__`, abbreviated as `$B` in Brython scripts.
 
