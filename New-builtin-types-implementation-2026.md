@@ -56,7 +56,7 @@ _b_.AttributeError.tp_members = [
 
 When all built-in types have been defined, the script **`finalize_builtin_types.js`** scans all the builtin types. It creates a dictionary for each type, and sets its keys / values.
 
-For instance, if a type has an attribute `mp_length`, it defines list.dict['__len__'] as a specific object, an instance of the internal class $B.wrapper_descriptor, which references the underlying function _b_.list.mp_length.
+For instance, if a type has an attribute `mp_length`, it defines `list.dict['__len__']` as a specific object, an instance of the internal class `$B.wrapper_descriptor`, which references the underlying function `_b_.list.mp_length`.
 
 
 
