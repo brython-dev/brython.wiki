@@ -20,7 +20,7 @@ For instance, `set` is initialized as the Javascript object
 }
 ```
 
-The types that are available in Python builtins (such as `object`, `int`, etc.) are defined as attributes of `_b_` (`_b_.object`, `_b_.int`...). The other builtin types such a the type of functions, generators, etc. are attributes of `$B` (`$B.function`, `$B.generator`, etc.)
+The types that are available in Python builtins (such as `object`, `int`, etc.) are defined as attributes of `_b_` (`_b_.object`, `_b_.int`...). The other builtin types such as the type of functions, generators, etc. are attributes of `$B` (`$B.function`, `$B.generator`, etc.)
 
 ## 2. Types features
 
