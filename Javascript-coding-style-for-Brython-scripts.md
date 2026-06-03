@@ -28,78 +28,78 @@ Yes:
     x = "a"
     y = "b"
 ```
-- no space between if, for, while etc. and the parenthesis
+- one space between if, for, while etc. and the parenthesis
 
 No:
-```javascript
-    if (condition)
-```
-Yes:
 ```javascript
     if(condition)
 ```
-- no space between the closing parenthesis and the following curly brace
+Yes:
+```javascript
+    if (condition)
+```
+- one space between the closing parenthesis and the following curly brace
 
 No:
-```javascript
-    while (condition) {
-        do_something
-    }
-```
-Yes:
 ```javascript
     while(condition){
         do_something
     }
 ```
-- for lines that start or end with a curly brace, no space after or before
+Yes:
+```javascript
+    while (condition) {
+        do_something
+    }
+```
+- for lines that start or end with a curly brace, one space after or before
 
 No:
 ```javascript
-    } else {
+    }else{
 ```
 Yes:
 ```javascript
-    }else{
+    } else {
 ```
 - if ";" is used, no whitespace before, one after
 
 No:
 ```javascript
-    for(var i = 0;i < 10;i++)
+    for (var i = 0;i < 10;i++)
 ```
 Yes:
 ```javascript
-    for(var i = 0; i < 10; i++)
+    for (var i = 0; i < 10; i++)
 ```
 - always use the curly braces for code blocks, don't use indentation
 
 No:
 ```javascript
-    if(condition)
+    if (condition)
         do_something
 ```
 Yes:
 ```javascript
-    if(condition){
+    if (condition) {
         do_something
     }
 ```
 - short expressions can be on the same line if line length <= 79
 ```javascript
-    if(condition){do_something()}
+    if (condition) { do_something() }
 ```
-In this case, no whitespace between the curly braces and the code inside.
+In this case, one whitespace between the curly braces and the code inside.
 
 - one space before and after operators and the equal sign
 
 No:
 ```javascript
-    if(x<1){y=0}
+    if (x<1) { y=0 }
 ```
 Yes:
 ```javascript
-    if(x < 1){y = 0}
+    if (x < 1) { y = 0 }
 ```
 
 - one space after "," or ":", none before
